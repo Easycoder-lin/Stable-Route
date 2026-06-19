@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="188" role="img">
+<title>Estimated WTP proxy</title>
+<text x="20" y="30" font-size="18">Estimated WTP proxy</text>
+<text x="20" y="75" font-size="12">conservative</text>
+<rect x="190" y="60" width="13" height="20" fill="#2f6f73" />
+<text x="213" y="75" font-size="12">113.0145596590909090909090909 TWD</text>
+<text x="20" y="111" font-size="12">base_sme</text>
+<rect x="190" y="96" width="111" height="20" fill="#2f6f73" />
+<text x="311" y="111" font-size="12">947.8295454545454545454545454 TWD</text>
+<text x="20" y="147" font-size="12">high_usage</text>
+<rect x="190" y="132" width="520" height="20" fill="#2f6f73" />
+<text x="720" y="147" font-size="12">4415.659090909090909090909092 TWD</text>
+</svg>

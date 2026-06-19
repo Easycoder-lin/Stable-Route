@@ -1,0 +1,76 @@
+[
+  {
+    "source": "max_exchange",
+    "market": "USDC/TWD",
+    "base_asset": "USDC",
+    "quote_asset": "TWD",
+    "best_bid": "31.210",
+    "best_ask": "31.240",
+    "mid_price": "31.225",
+    "spread": "0.030",
+    "spread_bps": "9.607686148919135308246597278",
+    "bids": [
+      {
+        "price": "31.210",
+        "quantity": "1200"
+      },
+      {
+        "price": "31.200",
+        "quantity": "4000"
+      },
+      {
+        "price": "31.190",
+        "quantity": "9000"
+      }
+    ],
+    "asks": [
+      {
+        "price": "31.240",
+        "quantity": "1500"
+      },
+      {
+        "price": "31.250",
+        "quantity": "7000"
+      },
+      {
+        "price": "31.270",
+        "quantity": "10000"
+      }
+    ],
+    "quoted_at": "2026-06-18T08:00:00Z",
+    "collected_at": "2026-06-19T14:37:10.057812Z"
+  },
+  {
+    "source": "bitopro",
+    "market": "USDC/TWD",
+    "base_asset": "USDC",
+    "quote_asset": "TWD",
+    "best_bid": "31.205",
+    "best_ask": "31.235",
+    "mid_price": "31.220",
+    "spread": "0.030",
+    "spread_bps": "9.609224855861627162075592569",
+    "bids": [
+      {
+        "price": "31.205",
+        "quantity": "1800"
+      },
+      {
+        "price": "31.195",
+        "quantity": "5000"
+      }
+    ],
+    "asks": [
+      {
+        "price": "31.235",
+        "quantity": "2200"
+      },
+      {
+        "price": "31.245",
+        "quantity": "6500"
+      }
+    ],
+    "quoted_at": "2026-06-18T08:00:00Z",
+    "collected_at": "2026-06-19T14:37:10.059407Z"
+  }
+]

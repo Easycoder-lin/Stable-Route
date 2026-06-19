@@ -1,0 +1,1 @@
+"""Manual SME-statistics importer."""

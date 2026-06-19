@@ -1,0 +1,38 @@
+{
+  "target_segment_exists": {
+    "status": "supported",
+    "required_evidence": [
+      "sme_market"
+    ],
+    "allowed_wording": "Supported by available public-data evidence."
+  },
+  "corridor_is_material": {
+    "status": "supported",
+    "required_evidence": [
+      "trade_corridor",
+      "foreign_exchange_flow"
+    ],
+    "allowed_wording": "Supported by available public-data evidence."
+  },
+  "existing_process_has_cost_uncertainty": {
+    "status": "supported",
+    "required_evidence": [
+      "bank_fee"
+    ],
+    "allowed_wording": "Supported by available public-data evidence."
+  },
+  "route_costs_differ": {
+    "status": "supported",
+    "required_evidence": [
+      "route_cost_comparison"
+    ],
+    "allowed_wording": "Supported by available public-data evidence."
+  },
+  "customers_will_pay": {
+    "status": "proxy_only",
+    "required_evidence": [
+      "actual_purchase_or_survey"
+    ],
+    "allowed_wording": "The public-data proxy estimates that a base-case SME may rationally pay approximately NT$X per month."
+  }
+}

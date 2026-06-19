@@ -1,0 +1,94 @@
+{
+  "calculation_started_at": "2026-06-19T14:37:10.097904Z",
+  "calculation_completed_at": "2026-06-19T14:37:10.123042Z",
+  "input_snapshot_times": {
+    "fx_quote": "2026-06-19T14:37:10.050308Z",
+    "stablecoin_market": "2026-06-19T14:37:10.062919Z",
+    "orderbooks": {
+      "max": "2026-06-19T14:37:10.057812Z",
+      "bitopro": "2026-06-19T14:37:10.059407Z"
+    }
+  },
+  "payment_amounts": [
+    "1000",
+    "5000",
+    "10000",
+    "50000"
+  ],
+  "routes_attempted": 28,
+  "routes_completed": 4,
+  "routes_partial": 16,
+  "routes_skipped": 8,
+  "routes_failed": 0,
+  "rankable_routes": 4,
+  "non_rankable_routes": 16,
+  "missing_critical_inputs": [],
+  "stale_inputs": [],
+  "skipped_routes": [
+    {
+      "exchange": "max",
+      "network": "base",
+      "reason": "network not configured as supported"
+    },
+    {
+      "exchange": "bitopro",
+      "network": "base",
+      "reason": "network not configured as supported"
+    },
+    {
+      "exchange": "max",
+      "network": "base",
+      "reason": "network not configured as supported"
+    },
+    {
+      "exchange": "bitopro",
+      "network": "base",
+      "reason": "network not configured as supported"
+    },
+    {
+      "exchange": "max",
+      "network": "base",
+      "reason": "network not configured as supported"
+    },
+    {
+      "exchange": "bitopro",
+      "network": "base",
+      "reason": "network not configured as supported"
+    },
+    {
+      "exchange": "max",
+      "network": "base",
+      "reason": "network not configured as supported"
+    },
+    {
+      "exchange": "bitopro",
+      "network": "base",
+      "reason": "network not configured as supported"
+    }
+  ],
+  "failed_routes": [],
+  "counts": {
+    "traditional": 4,
+    "stablecoin": 16,
+    "exchange": {
+      "max": 8,
+      "bitopro": 8
+    },
+    "network": {
+      "ethereum": 16,
+      "base": 0
+    },
+    "receiver_scenario": {
+      "supplier_accepts_usdc": 8,
+      "supplier_requires_usd": 8
+    }
+  },
+  "offline": true,
+  "output_files": {
+    "route_cost_comparison.csv": "/home/easycoder/school/BDA_final/data/processed/latest/route_cost_comparison.csv",
+    "route_cost_comparison.json": "/home/easycoder/school/BDA_final/data/processed/latest/route_cost_comparison.json",
+    "route_rankings.json": "/home/easycoder/school/BDA_final/data/processed/latest/route_rankings.json",
+    "route_calculation_summary.json": "/home/easycoder/school/BDA_final/data/processed/latest/route_calculation_summary.json"
+  },
+  "rounding_policy": "Internal Decimal precision retained; USD display 2 decimals, TWD display 2 decimals or nearest integer, bps 2 decimals, USDC at least 6 decimals."
+}

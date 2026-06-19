@@ -1,0 +1,3212 @@
+[
+  {
+    "route_id": "bank_wire_1000",
+    "route_name": "Taiwan Bank Wire",
+    "route_type": "traditional",
+    "exchange": null,
+    "network": null,
+    "receiver_scenario": null,
+    "quantity_mode": null,
+    "payment_amount_usd": "1000",
+    "sender_required_twd": {
+      "low": "31250.000",
+      "base": "31250.000",
+      "high": "31250.000"
+    },
+    "total_cost_usd": {
+      "low": "0.3201024327784891165172855314",
+      "base": "20.32010243277848911651728553",
+      "high": "40.32010243277848911651728553"
+    },
+    "effective_cost_rate": {
+      "low": "0.0003201024327784891165172855314",
+      "base": "0.02032010243277848911651728553",
+      "high": "0.04032010243277848911651728553"
+    },
+    "receiver_amount_usd": {
+      "low": "1000",
+      "base": "980",
+      "high": "960"
+    },
+    "receiver_amount_usdc": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "settlement_time": {
+      "low": "0.5",
+      "base": "1",
+      "high": "3"
+    },
+    "blockchain_confirmation_estimate": null,
+    "end_to_end_settlement_estimate": {
+      "low": "0.5",
+      "base": "1",
+      "high": "3"
+    },
+    "cost_components": [
+      {
+        "name": "fx_markup",
+        "category": "bank_wire",
+        "amount": "0.3201024327784891165172855314",
+        "currency": "USD",
+        "status": "known",
+        "source_type": "live_api",
+        "source_name": "bank_of_taiwan",
+        "source_url": "https://rate.bot.com.tw/xrt/flcsv/0/day",
+        "observed_at": "2026-06-19T14:37:10.050308Z",
+        "effective_date": null,
+        "freshness_status": "observed",
+        "notes": "Calculated from observed sell rate versus midpoint using observed_sell_rate."
+      },
+      {
+        "name": "bank_handling_fee",
+        "category": "bank_wire",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "Generic benchmark excludes bank-specific handling fees because no verified bank-specific route is configured."
+      },
+      {
+        "name": "cable_fee",
+        "category": "bank_wire",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "Generic benchmark excludes bank-specific cable fees because no verified bank-specific route is configured."
+      },
+      {
+        "name": "correspondent_bank_fee",
+        "category": "bank_wire",
+        "amount": "20",
+        "currency": "USD",
+        "status": "variable",
+        "source_type": "public_proxy",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "Variable receiver-side fee proxy preserved from phase 1."
+      },
+      {
+        "name": "beneficiary_bank_fee",
+        "category": "bank_wire",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": null,
+        "freshness_status": "reviewed",
+        "notes": "Combined with correspondent fee proxy."
+      }
+    ],
+    "confidence_score": "93.00",
+    "confidence_level": "high",
+    "confidence_breakdown": {
+      "data_completeness": "40",
+      "data_freshness": "25",
+      "source_reliability": "16",
+      "assumption_burden": "12"
+    },
+    "confidence_warnings": [
+      "variable correspondent/beneficiary fee"
+    ],
+    "data_status": "complete",
+    "is_rankable": true,
+    "warnings": [
+      "Generic bank-wire benchmark; bank-specific fees may vary.",
+      "variable correspondent/beneficiary fee"
+    ],
+    "route_steps": [
+      "TWD funding",
+      "Bank FX conversion",
+      "International wire",
+      "Correspondent/beneficiary bank processing"
+    ],
+    "skipped_reason": null,
+    "calculated_at": "2026-06-19T14:37:10.097904Z",
+    "details": {
+      "fx_method": "observed_sell_rate"
+    }
+  },
+  {
+    "route_id": "max_ethereum_supplier_accepts_usdc_nominal_1000",
+    "route_name": "MAX -> USDC -> Ethereum -> USDC",
+    "route_type": "stablecoin",
+    "exchange": "max",
+    "network": "ethereum",
+    "receiver_scenario": "supplier_accepts_usdc",
+    "quantity_mode": "nominal",
+    "payment_amount_usd": "1000",
+    "sender_required_twd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "total_cost_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "effective_cost_rate": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usdc": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "settlement_time": {
+      "low": "0.271",
+      "base": "1.105",
+      "high": "2.52"
+    },
+    "blockchain_confirmation_estimate": {
+      "low": "0.001",
+      "base": "0.005",
+      "high": "0.02"
+    },
+    "end_to_end_settlement_estimate": {
+      "low": "0.271",
+      "base": "1.105",
+      "high": "2.52"
+    },
+    "cost_components": [
+      {
+        "name": "cex_spread_and_slippage",
+        "category": "stablecoin_onramp",
+        "amount": "0",
+        "currency": "USD",
+        "status": "known",
+        "source_type": "live_api",
+        "source_name": "max_exchange",
+        "source_url": null,
+        "observed_at": "2026-06-19T14:37:10.057812Z",
+        "effective_date": null,
+        "freshness_status": "observed",
+        "notes": "Order-book VWAP cost versus USD/TWD midpoint reference."
+      },
+      {
+        "name": "cex_trading_fee",
+        "category": "stablecoin_onramp",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "fee_application=fee_on_quote"
+      },
+      {
+        "name": "cex_withdrawal_fee",
+        "category": "stablecoin_withdrawal",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No verified MAX USDC Ethereum withdrawal fee configured."
+      },
+      {
+        "name": "blockchain_network_fee",
+        "category": "network",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": null,
+        "freshness_status": "not_applicable",
+        "notes": "Default CEX withdrawal route charges exchange withdrawal fee only; no extra wallet-originated transfer is modeled."
+      },
+      {
+        "name": "receiver_offramp_fee",
+        "category": "receiver",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No off-ramp when supplier accepts USDC directly."
+      }
+    ],
+    "confidence_score": "50.00",
+    "confidence_level": "low",
+    "confidence_breakdown": {
+      "data_completeness": "0",
+      "data_freshness": "25",
+      "source_reliability": "12",
+      "assumption_burden": "13"
+    },
+    "confidence_warnings": [
+      "critical route component is missing",
+      "estimated stablecoin settlement timing"
+    ],
+    "data_status": "partial",
+    "is_rankable": false,
+    "warnings": [
+      "Exchange account availability, withdrawal eligibility, and receiver acceptance are assumed.",
+      "Exchange trading fee is missing; route is partial and non-rankable.",
+      "Exchange withdrawal fee is missing; route is partial and non-rankable.",
+      "critical route component is missing",
+      "estimated stablecoin settlement timing"
+    ],
+    "route_steps": [
+      "TWD funding",
+      "USDC purchase",
+      "Exchange withdrawal",
+      "Blockchain settlement"
+    ],
+    "skipped_reason": null,
+    "calculated_at": "2026-06-19T14:37:10.097904Z",
+    "details": {
+      "target_usdc": "1000",
+      "quantity_mode": "nominal",
+      "best_ask": "31.240",
+      "filled_quantity": "1000",
+      "unfilled_quantity": "0",
+      "vwap": "31.240",
+      "slippage_bps": "0",
+      "trading_fee_twd": null,
+      "trading_fee_usd": null,
+      "trading_fee_usdc": null,
+      "receiver_market_value_is_estimate": true
+    }
+  },
+  {
+    "route_id": "max_ethereum_supplier_requires_usd_nominal_1000",
+    "route_name": "MAX -> USDC -> Ethereum -> USD",
+    "route_type": "stablecoin",
+    "exchange": "max",
+    "network": "ethereum",
+    "receiver_scenario": "supplier_requires_usd",
+    "quantity_mode": "nominal",
+    "payment_amount_usd": "1000",
+    "sender_required_twd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "total_cost_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "effective_cost_rate": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usdc": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "settlement_time": {
+      "low": "0.771",
+      "base": "2.105",
+      "high": "4.52"
+    },
+    "blockchain_confirmation_estimate": {
+      "low": "0.001",
+      "base": "0.005",
+      "high": "0.02"
+    },
+    "end_to_end_settlement_estimate": {
+      "low": "0.771",
+      "base": "2.105",
+      "high": "4.52"
+    },
+    "cost_components": [
+      {
+        "name": "cex_spread_and_slippage",
+        "category": "stablecoin_onramp",
+        "amount": "0",
+        "currency": "USD",
+        "status": "known",
+        "source_type": "live_api",
+        "source_name": "max_exchange",
+        "source_url": null,
+        "observed_at": "2026-06-19T14:37:10.057812Z",
+        "effective_date": null,
+        "freshness_status": "observed",
+        "notes": "Order-book VWAP cost versus USD/TWD midpoint reference."
+      },
+      {
+        "name": "cex_trading_fee",
+        "category": "stablecoin_onramp",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "fee_application=fee_on_quote"
+      },
+      {
+        "name": "cex_withdrawal_fee",
+        "category": "stablecoin_withdrawal",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No verified MAX USDC Ethereum withdrawal fee configured."
+      },
+      {
+        "name": "blockchain_network_fee",
+        "category": "network",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": null,
+        "freshness_status": "not_applicable",
+        "notes": "Default CEX withdrawal route charges exchange withdrawal fee only; no extra wallet-originated transfer is modeled."
+      },
+      {
+        "name": "receiver_offramp_fee",
+        "category": "receiver",
+        "amount": "0",
+        "currency": "USD",
+        "status": "estimated",
+        "source_type": "public_proxy",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "Estimated public-data scenario. Eligibility and bank receiving fees may vary."
+      }
+    ],
+    "confidence_score": "49.00",
+    "confidence_level": "low",
+    "confidence_breakdown": {
+      "data_completeness": "0",
+      "data_freshness": "25",
+      "source_reliability": "12",
+      "assumption_burden": "12"
+    },
+    "confidence_warnings": [
+      "critical route component is missing",
+      "estimated stablecoin settlement timing"
+    ],
+    "data_status": "partial",
+    "is_rankable": false,
+    "warnings": [
+      "Exchange account availability, withdrawal eligibility, and receiver acceptance are assumed.",
+      "Exchange trading fee is missing; route is partial and non-rankable.",
+      "Exchange withdrawal fee is missing; route is partial and non-rankable.",
+      "critical route component is missing",
+      "estimated stablecoin settlement timing"
+    ],
+    "route_steps": [
+      "TWD funding",
+      "USDC purchase",
+      "Exchange withdrawal",
+      "Blockchain settlement",
+      "Optional receiver off-ramp"
+    ],
+    "skipped_reason": null,
+    "calculated_at": "2026-06-19T14:37:10.097904Z",
+    "details": {
+      "target_usdc": "1000",
+      "quantity_mode": "nominal",
+      "best_ask": "31.240",
+      "filled_quantity": "1000",
+      "unfilled_quantity": "0",
+      "vwap": "31.240",
+      "slippage_bps": "0",
+      "trading_fee_twd": null,
+      "trading_fee_usd": null,
+      "trading_fee_usdc": null,
+      "receiver_market_value_is_estimate": true
+    }
+  },
+  {
+    "route_id": "bitopro_ethereum_supplier_accepts_usdc_nominal_1000",
+    "route_name": "BitoPro -> USDC -> Ethereum -> USDC",
+    "route_type": "stablecoin",
+    "exchange": "bitopro",
+    "network": "ethereum",
+    "receiver_scenario": "supplier_accepts_usdc",
+    "quantity_mode": "nominal",
+    "payment_amount_usd": "1000",
+    "sender_required_twd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "total_cost_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "effective_cost_rate": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usdc": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "settlement_time": {
+      "low": "0.271",
+      "base": "1.105",
+      "high": "2.52"
+    },
+    "blockchain_confirmation_estimate": {
+      "low": "0.001",
+      "base": "0.005",
+      "high": "0.02"
+    },
+    "end_to_end_settlement_estimate": {
+      "low": "0.271",
+      "base": "1.105",
+      "high": "2.52"
+    },
+    "cost_components": [
+      {
+        "name": "cex_spread_and_slippage",
+        "category": "stablecoin_onramp",
+        "amount": "-0.1600512163892445582586427657",
+        "currency": "USD",
+        "status": "known",
+        "source_type": "live_api",
+        "source_name": "bitopro",
+        "source_url": null,
+        "observed_at": "2026-06-19T14:37:10.059407Z",
+        "effective_date": null,
+        "freshness_status": "observed",
+        "notes": "Order-book VWAP cost versus USD/TWD midpoint reference."
+      },
+      {
+        "name": "cex_trading_fee",
+        "category": "stablecoin_onramp",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "fee_application=fee_on_quote"
+      },
+      {
+        "name": "cex_withdrawal_fee",
+        "category": "stablecoin_withdrawal",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No verified BitoPro USDC Ethereum withdrawal fee configured."
+      },
+      {
+        "name": "blockchain_network_fee",
+        "category": "network",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": null,
+        "freshness_status": "not_applicable",
+        "notes": "Default CEX withdrawal route charges exchange withdrawal fee only; no extra wallet-originated transfer is modeled."
+      },
+      {
+        "name": "receiver_offramp_fee",
+        "category": "receiver",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No off-ramp when supplier accepts USDC directly."
+      }
+    ],
+    "confidence_score": "50.00",
+    "confidence_level": "low",
+    "confidence_breakdown": {
+      "data_completeness": "0",
+      "data_freshness": "25",
+      "source_reliability": "12",
+      "assumption_burden": "13"
+    },
+    "confidence_warnings": [
+      "critical route component is missing",
+      "estimated stablecoin settlement timing"
+    ],
+    "data_status": "partial",
+    "is_rankable": false,
+    "warnings": [
+      "Exchange account availability, withdrawal eligibility, and receiver acceptance are assumed.",
+      "Exchange trading fee is missing; route is partial and non-rankable.",
+      "Exchange withdrawal fee is missing; route is partial and non-rankable.",
+      "critical route component is missing",
+      "estimated stablecoin settlement timing"
+    ],
+    "route_steps": [
+      "TWD funding",
+      "USDC purchase",
+      "Exchange withdrawal",
+      "Blockchain settlement"
+    ],
+    "skipped_reason": null,
+    "calculated_at": "2026-06-19T14:37:10.097904Z",
+    "details": {
+      "target_usdc": "1000",
+      "quantity_mode": "nominal",
+      "best_ask": "31.235",
+      "filled_quantity": "1000",
+      "unfilled_quantity": "0",
+      "vwap": "31.235",
+      "slippage_bps": "0",
+      "trading_fee_twd": null,
+      "trading_fee_usd": null,
+      "trading_fee_usdc": null,
+      "receiver_market_value_is_estimate": true
+    }
+  },
+  {
+    "route_id": "bitopro_ethereum_supplier_requires_usd_nominal_1000",
+    "route_name": "BitoPro -> USDC -> Ethereum -> USD",
+    "route_type": "stablecoin",
+    "exchange": "bitopro",
+    "network": "ethereum",
+    "receiver_scenario": "supplier_requires_usd",
+    "quantity_mode": "nominal",
+    "payment_amount_usd": "1000",
+    "sender_required_twd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "total_cost_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "effective_cost_rate": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usdc": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "settlement_time": {
+      "low": "0.771",
+      "base": "2.105",
+      "high": "4.52"
+    },
+    "blockchain_confirmation_estimate": {
+      "low": "0.001",
+      "base": "0.005",
+      "high": "0.02"
+    },
+    "end_to_end_settlement_estimate": {
+      "low": "0.771",
+      "base": "2.105",
+      "high": "4.52"
+    },
+    "cost_components": [
+      {
+        "name": "cex_spread_and_slippage",
+        "category": "stablecoin_onramp",
+        "amount": "-0.1600512163892445582586427657",
+        "currency": "USD",
+        "status": "known",
+        "source_type": "live_api",
+        "source_name": "bitopro",
+        "source_url": null,
+        "observed_at": "2026-06-19T14:37:10.059407Z",
+        "effective_date": null,
+        "freshness_status": "observed",
+        "notes": "Order-book VWAP cost versus USD/TWD midpoint reference."
+      },
+      {
+        "name": "cex_trading_fee",
+        "category": "stablecoin_onramp",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "fee_application=fee_on_quote"
+      },
+      {
+        "name": "cex_withdrawal_fee",
+        "category": "stablecoin_withdrawal",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No verified BitoPro USDC Ethereum withdrawal fee configured."
+      },
+      {
+        "name": "blockchain_network_fee",
+        "category": "network",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": null,
+        "freshness_status": "not_applicable",
+        "notes": "Default CEX withdrawal route charges exchange withdrawal fee only; no extra wallet-originated transfer is modeled."
+      },
+      {
+        "name": "receiver_offramp_fee",
+        "category": "receiver",
+        "amount": "0",
+        "currency": "USD",
+        "status": "estimated",
+        "source_type": "public_proxy",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "Estimated public-data scenario. Eligibility and bank receiving fees may vary."
+      }
+    ],
+    "confidence_score": "49.00",
+    "confidence_level": "low",
+    "confidence_breakdown": {
+      "data_completeness": "0",
+      "data_freshness": "25",
+      "source_reliability": "12",
+      "assumption_burden": "12"
+    },
+    "confidence_warnings": [
+      "critical route component is missing",
+      "estimated stablecoin settlement timing"
+    ],
+    "data_status": "partial",
+    "is_rankable": false,
+    "warnings": [
+      "Exchange account availability, withdrawal eligibility, and receiver acceptance are assumed.",
+      "Exchange trading fee is missing; route is partial and non-rankable.",
+      "Exchange withdrawal fee is missing; route is partial and non-rankable.",
+      "critical route component is missing",
+      "estimated stablecoin settlement timing"
+    ],
+    "route_steps": [
+      "TWD funding",
+      "USDC purchase",
+      "Exchange withdrawal",
+      "Blockchain settlement",
+      "Optional receiver off-ramp"
+    ],
+    "skipped_reason": null,
+    "calculated_at": "2026-06-19T14:37:10.097904Z",
+    "details": {
+      "target_usdc": "1000",
+      "quantity_mode": "nominal",
+      "best_ask": "31.235",
+      "filled_quantity": "1000",
+      "unfilled_quantity": "0",
+      "vwap": "31.235",
+      "slippage_bps": "0",
+      "trading_fee_twd": null,
+      "trading_fee_usd": null,
+      "trading_fee_usdc": null,
+      "receiver_market_value_is_estimate": true
+    }
+  },
+  {
+    "route_id": "bank_wire_5000",
+    "route_name": "Taiwan Bank Wire",
+    "route_type": "traditional",
+    "exchange": null,
+    "network": null,
+    "receiver_scenario": null,
+    "quantity_mode": null,
+    "payment_amount_usd": "5000",
+    "sender_required_twd": {
+      "low": "156250.000",
+      "base": "156250.000",
+      "high": "156250.000"
+    },
+    "total_cost_usd": {
+      "low": "1.600512163892445582586427657",
+      "base": "21.60051216389244558258642766",
+      "high": "41.60051216389244558258642766"
+    },
+    "effective_cost_rate": {
+      "low": "0.0003201024327784891165172855314",
+      "base": "0.004320102432778489116517285532",
+      "high": "0.008320102432778489116517285532"
+    },
+    "receiver_amount_usd": {
+      "low": "5000",
+      "base": "4980",
+      "high": "4960"
+    },
+    "receiver_amount_usdc": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "settlement_time": {
+      "low": "0.5",
+      "base": "1",
+      "high": "3"
+    },
+    "blockchain_confirmation_estimate": null,
+    "end_to_end_settlement_estimate": {
+      "low": "0.5",
+      "base": "1",
+      "high": "3"
+    },
+    "cost_components": [
+      {
+        "name": "fx_markup",
+        "category": "bank_wire",
+        "amount": "1.600512163892445582586427657",
+        "currency": "USD",
+        "status": "known",
+        "source_type": "live_api",
+        "source_name": "bank_of_taiwan",
+        "source_url": "https://rate.bot.com.tw/xrt/flcsv/0/day",
+        "observed_at": "2026-06-19T14:37:10.050308Z",
+        "effective_date": null,
+        "freshness_status": "observed",
+        "notes": "Calculated from observed sell rate versus midpoint using observed_sell_rate."
+      },
+      {
+        "name": "bank_handling_fee",
+        "category": "bank_wire",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "Generic benchmark excludes bank-specific handling fees because no verified bank-specific route is configured."
+      },
+      {
+        "name": "cable_fee",
+        "category": "bank_wire",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "Generic benchmark excludes bank-specific cable fees because no verified bank-specific route is configured."
+      },
+      {
+        "name": "correspondent_bank_fee",
+        "category": "bank_wire",
+        "amount": "20",
+        "currency": "USD",
+        "status": "variable",
+        "source_type": "public_proxy",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "Variable receiver-side fee proxy preserved from phase 1."
+      },
+      {
+        "name": "beneficiary_bank_fee",
+        "category": "bank_wire",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": null,
+        "freshness_status": "reviewed",
+        "notes": "Combined with correspondent fee proxy."
+      }
+    ],
+    "confidence_score": "93.00",
+    "confidence_level": "high",
+    "confidence_breakdown": {
+      "data_completeness": "40",
+      "data_freshness": "25",
+      "source_reliability": "16",
+      "assumption_burden": "12"
+    },
+    "confidence_warnings": [
+      "variable correspondent/beneficiary fee"
+    ],
+    "data_status": "complete",
+    "is_rankable": true,
+    "warnings": [
+      "Generic bank-wire benchmark; bank-specific fees may vary.",
+      "variable correspondent/beneficiary fee"
+    ],
+    "route_steps": [
+      "TWD funding",
+      "Bank FX conversion",
+      "International wire",
+      "Correspondent/beneficiary bank processing"
+    ],
+    "skipped_reason": null,
+    "calculated_at": "2026-06-19T14:37:10.097904Z",
+    "details": {
+      "fx_method": "observed_sell_rate"
+    }
+  },
+  {
+    "route_id": "max_ethereum_supplier_accepts_usdc_nominal_5000",
+    "route_name": "MAX -> USDC -> Ethereum -> USDC",
+    "route_type": "stablecoin",
+    "exchange": "max",
+    "network": "ethereum",
+    "receiver_scenario": "supplier_accepts_usdc",
+    "quantity_mode": "nominal",
+    "payment_amount_usd": "5000",
+    "sender_required_twd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "total_cost_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "effective_cost_rate": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usdc": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "settlement_time": {
+      "low": "0.271",
+      "base": "1.105",
+      "high": "2.52"
+    },
+    "blockchain_confirmation_estimate": {
+      "low": "0.001",
+      "base": "0.005",
+      "high": "0.02"
+    },
+    "end_to_end_settlement_estimate": {
+      "low": "0.271",
+      "base": "1.105",
+      "high": "2.52"
+    },
+    "cost_components": [
+      {
+        "name": "cex_spread_and_slippage",
+        "category": "stablecoin_onramp",
+        "amount": "1.120358514724711907810499360",
+        "currency": "USD",
+        "status": "known",
+        "source_type": "live_api",
+        "source_name": "max_exchange",
+        "source_url": null,
+        "observed_at": "2026-06-19T14:37:10.057812Z",
+        "effective_date": null,
+        "freshness_status": "observed",
+        "notes": "Order-book VWAP cost versus USD/TWD midpoint reference."
+      },
+      {
+        "name": "cex_trading_fee",
+        "category": "stablecoin_onramp",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "fee_application=fee_on_quote"
+      },
+      {
+        "name": "cex_withdrawal_fee",
+        "category": "stablecoin_withdrawal",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No verified MAX USDC Ethereum withdrawal fee configured."
+      },
+      {
+        "name": "blockchain_network_fee",
+        "category": "network",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": null,
+        "freshness_status": "not_applicable",
+        "notes": "Default CEX withdrawal route charges exchange withdrawal fee only; no extra wallet-originated transfer is modeled."
+      },
+      {
+        "name": "receiver_offramp_fee",
+        "category": "receiver",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No off-ramp when supplier accepts USDC directly."
+      }
+    ],
+    "confidence_score": "50.00",
+    "confidence_level": "low",
+    "confidence_breakdown": {
+      "data_completeness": "0",
+      "data_freshness": "25",
+      "source_reliability": "12",
+      "assumption_burden": "13"
+    },
+    "confidence_warnings": [
+      "critical route component is missing",
+      "estimated stablecoin settlement timing"
+    ],
+    "data_status": "partial",
+    "is_rankable": false,
+    "warnings": [
+      "Exchange account availability, withdrawal eligibility, and receiver acceptance are assumed.",
+      "Exchange trading fee is missing; route is partial and non-rankable.",
+      "Exchange withdrawal fee is missing; route is partial and non-rankable.",
+      "critical route component is missing",
+      "estimated stablecoin settlement timing"
+    ],
+    "route_steps": [
+      "TWD funding",
+      "USDC purchase",
+      "Exchange withdrawal",
+      "Blockchain settlement"
+    ],
+    "skipped_reason": null,
+    "calculated_at": "2026-06-19T14:37:10.097904Z",
+    "details": {
+      "target_usdc": "5000",
+      "quantity_mode": "nominal",
+      "best_ask": "31.240",
+      "filled_quantity": "5000",
+      "unfilled_quantity": "0",
+      "vwap": "31.247",
+      "slippage_bps": "2.240717029449423815620998720",
+      "trading_fee_twd": null,
+      "trading_fee_usd": null,
+      "trading_fee_usdc": null,
+      "receiver_market_value_is_estimate": true
+    }
+  },
+  {
+    "route_id": "max_ethereum_supplier_requires_usd_nominal_5000",
+    "route_name": "MAX -> USDC -> Ethereum -> USD",
+    "route_type": "stablecoin",
+    "exchange": "max",
+    "network": "ethereum",
+    "receiver_scenario": "supplier_requires_usd",
+    "quantity_mode": "nominal",
+    "payment_amount_usd": "5000",
+    "sender_required_twd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "total_cost_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "effective_cost_rate": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usdc": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "settlement_time": {
+      "low": "0.771",
+      "base": "2.105",
+      "high": "4.52"
+    },
+    "blockchain_confirmation_estimate": {
+      "low": "0.001",
+      "base": "0.005",
+      "high": "0.02"
+    },
+    "end_to_end_settlement_estimate": {
+      "low": "0.771",
+      "base": "2.105",
+      "high": "4.52"
+    },
+    "cost_components": [
+      {
+        "name": "cex_spread_and_slippage",
+        "category": "stablecoin_onramp",
+        "amount": "1.120358514724711907810499360",
+        "currency": "USD",
+        "status": "known",
+        "source_type": "live_api",
+        "source_name": "max_exchange",
+        "source_url": null,
+        "observed_at": "2026-06-19T14:37:10.057812Z",
+        "effective_date": null,
+        "freshness_status": "observed",
+        "notes": "Order-book VWAP cost versus USD/TWD midpoint reference."
+      },
+      {
+        "name": "cex_trading_fee",
+        "category": "stablecoin_onramp",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "fee_application=fee_on_quote"
+      },
+      {
+        "name": "cex_withdrawal_fee",
+        "category": "stablecoin_withdrawal",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No verified MAX USDC Ethereum withdrawal fee configured."
+      },
+      {
+        "name": "blockchain_network_fee",
+        "category": "network",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": null,
+        "freshness_status": "not_applicable",
+        "notes": "Default CEX withdrawal route charges exchange withdrawal fee only; no extra wallet-originated transfer is modeled."
+      },
+      {
+        "name": "receiver_offramp_fee",
+        "category": "receiver",
+        "amount": "0",
+        "currency": "USD",
+        "status": "estimated",
+        "source_type": "public_proxy",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "Estimated public-data scenario. Eligibility and bank receiving fees may vary."
+      }
+    ],
+    "confidence_score": "49.00",
+    "confidence_level": "low",
+    "confidence_breakdown": {
+      "data_completeness": "0",
+      "data_freshness": "25",
+      "source_reliability": "12",
+      "assumption_burden": "12"
+    },
+    "confidence_warnings": [
+      "critical route component is missing",
+      "estimated stablecoin settlement timing"
+    ],
+    "data_status": "partial",
+    "is_rankable": false,
+    "warnings": [
+      "Exchange account availability, withdrawal eligibility, and receiver acceptance are assumed.",
+      "Exchange trading fee is missing; route is partial and non-rankable.",
+      "Exchange withdrawal fee is missing; route is partial and non-rankable.",
+      "critical route component is missing",
+      "estimated stablecoin settlement timing"
+    ],
+    "route_steps": [
+      "TWD funding",
+      "USDC purchase",
+      "Exchange withdrawal",
+      "Blockchain settlement",
+      "Optional receiver off-ramp"
+    ],
+    "skipped_reason": null,
+    "calculated_at": "2026-06-19T14:37:10.097904Z",
+    "details": {
+      "target_usdc": "5000",
+      "quantity_mode": "nominal",
+      "best_ask": "31.240",
+      "filled_quantity": "5000",
+      "unfilled_quantity": "0",
+      "vwap": "31.247",
+      "slippage_bps": "2.240717029449423815620998720",
+      "trading_fee_twd": null,
+      "trading_fee_usd": null,
+      "trading_fee_usdc": null,
+      "receiver_market_value_is_estimate": true
+    }
+  },
+  {
+    "route_id": "bitopro_ethereum_supplier_accepts_usdc_nominal_5000",
+    "route_name": "BitoPro -> USDC -> Ethereum -> USDC",
+    "route_type": "stablecoin",
+    "exchange": "bitopro",
+    "network": "ethereum",
+    "receiver_scenario": "supplier_accepts_usdc",
+    "quantity_mode": "nominal",
+    "payment_amount_usd": "5000",
+    "sender_required_twd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "total_cost_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "effective_cost_rate": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usdc": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "settlement_time": {
+      "low": "0.271",
+      "base": "1.105",
+      "high": "2.52"
+    },
+    "blockchain_confirmation_estimate": {
+      "low": "0.001",
+      "base": "0.005",
+      "high": "0.02"
+    },
+    "end_to_end_settlement_estimate": {
+      "low": "0.271",
+      "base": "1.105",
+      "high": "2.52"
+    },
+    "cost_components": [
+      {
+        "name": "cex_spread_and_slippage",
+        "category": "stablecoin_onramp",
+        "amount": "0.09603072983354673495518565941",
+        "currency": "USD",
+        "status": "known",
+        "source_type": "live_api",
+        "source_name": "bitopro",
+        "source_url": null,
+        "observed_at": "2026-06-19T14:37:10.059407Z",
+        "effective_date": null,
+        "freshness_status": "observed",
+        "notes": "Order-book VWAP cost versus USD/TWD midpoint reference."
+      },
+      {
+        "name": "cex_trading_fee",
+        "category": "stablecoin_onramp",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "fee_application=fee_on_quote"
+      },
+      {
+        "name": "cex_withdrawal_fee",
+        "category": "stablecoin_withdrawal",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No verified BitoPro USDC Ethereum withdrawal fee configured."
+      },
+      {
+        "name": "blockchain_network_fee",
+        "category": "network",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": null,
+        "freshness_status": "not_applicable",
+        "notes": "Default CEX withdrawal route charges exchange withdrawal fee only; no extra wallet-originated transfer is modeled."
+      },
+      {
+        "name": "receiver_offramp_fee",
+        "category": "receiver",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No off-ramp when supplier accepts USDC directly."
+      }
+    ],
+    "confidence_score": "50.00",
+    "confidence_level": "low",
+    "confidence_breakdown": {
+      "data_completeness": "0",
+      "data_freshness": "25",
+      "source_reliability": "12",
+      "assumption_burden": "13"
+    },
+    "confidence_warnings": [
+      "critical route component is missing",
+      "estimated stablecoin settlement timing"
+    ],
+    "data_status": "partial",
+    "is_rankable": false,
+    "warnings": [
+      "Exchange account availability, withdrawal eligibility, and receiver acceptance are assumed.",
+      "Exchange trading fee is missing; route is partial and non-rankable.",
+      "Exchange withdrawal fee is missing; route is partial and non-rankable.",
+      "critical route component is missing",
+      "estimated stablecoin settlement timing"
+    ],
+    "route_steps": [
+      "TWD funding",
+      "USDC purchase",
+      "Exchange withdrawal",
+      "Blockchain settlement"
+    ],
+    "skipped_reason": null,
+    "calculated_at": "2026-06-19T14:37:10.097904Z",
+    "details": {
+      "target_usdc": "5000",
+      "quantity_mode": "nominal",
+      "best_ask": "31.235",
+      "filled_quantity": "5000",
+      "unfilled_quantity": "0",
+      "vwap": "31.2406",
+      "slippage_bps": "1.792860573075076036497518809",
+      "trading_fee_twd": null,
+      "trading_fee_usd": null,
+      "trading_fee_usdc": null,
+      "receiver_market_value_is_estimate": true
+    }
+  },
+  {
+    "route_id": "bitopro_ethereum_supplier_requires_usd_nominal_5000",
+    "route_name": "BitoPro -> USDC -> Ethereum -> USD",
+    "route_type": "stablecoin",
+    "exchange": "bitopro",
+    "network": "ethereum",
+    "receiver_scenario": "supplier_requires_usd",
+    "quantity_mode": "nominal",
+    "payment_amount_usd": "5000",
+    "sender_required_twd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "total_cost_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "effective_cost_rate": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usdc": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "settlement_time": {
+      "low": "0.771",
+      "base": "2.105",
+      "high": "4.52"
+    },
+    "blockchain_confirmation_estimate": {
+      "low": "0.001",
+      "base": "0.005",
+      "high": "0.02"
+    },
+    "end_to_end_settlement_estimate": {
+      "low": "0.771",
+      "base": "2.105",
+      "high": "4.52"
+    },
+    "cost_components": [
+      {
+        "name": "cex_spread_and_slippage",
+        "category": "stablecoin_onramp",
+        "amount": "0.09603072983354673495518565941",
+        "currency": "USD",
+        "status": "known",
+        "source_type": "live_api",
+        "source_name": "bitopro",
+        "source_url": null,
+        "observed_at": "2026-06-19T14:37:10.059407Z",
+        "effective_date": null,
+        "freshness_status": "observed",
+        "notes": "Order-book VWAP cost versus USD/TWD midpoint reference."
+      },
+      {
+        "name": "cex_trading_fee",
+        "category": "stablecoin_onramp",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "fee_application=fee_on_quote"
+      },
+      {
+        "name": "cex_withdrawal_fee",
+        "category": "stablecoin_withdrawal",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No verified BitoPro USDC Ethereum withdrawal fee configured."
+      },
+      {
+        "name": "blockchain_network_fee",
+        "category": "network",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": null,
+        "freshness_status": "not_applicable",
+        "notes": "Default CEX withdrawal route charges exchange withdrawal fee only; no extra wallet-originated transfer is modeled."
+      },
+      {
+        "name": "receiver_offramp_fee",
+        "category": "receiver",
+        "amount": "0",
+        "currency": "USD",
+        "status": "estimated",
+        "source_type": "public_proxy",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "Estimated public-data scenario. Eligibility and bank receiving fees may vary."
+      }
+    ],
+    "confidence_score": "49.00",
+    "confidence_level": "low",
+    "confidence_breakdown": {
+      "data_completeness": "0",
+      "data_freshness": "25",
+      "source_reliability": "12",
+      "assumption_burden": "12"
+    },
+    "confidence_warnings": [
+      "critical route component is missing",
+      "estimated stablecoin settlement timing"
+    ],
+    "data_status": "partial",
+    "is_rankable": false,
+    "warnings": [
+      "Exchange account availability, withdrawal eligibility, and receiver acceptance are assumed.",
+      "Exchange trading fee is missing; route is partial and non-rankable.",
+      "Exchange withdrawal fee is missing; route is partial and non-rankable.",
+      "critical route component is missing",
+      "estimated stablecoin settlement timing"
+    ],
+    "route_steps": [
+      "TWD funding",
+      "USDC purchase",
+      "Exchange withdrawal",
+      "Blockchain settlement",
+      "Optional receiver off-ramp"
+    ],
+    "skipped_reason": null,
+    "calculated_at": "2026-06-19T14:37:10.097904Z",
+    "details": {
+      "target_usdc": "5000",
+      "quantity_mode": "nominal",
+      "best_ask": "31.235",
+      "filled_quantity": "5000",
+      "unfilled_quantity": "0",
+      "vwap": "31.2406",
+      "slippage_bps": "1.792860573075076036497518809",
+      "trading_fee_twd": null,
+      "trading_fee_usd": null,
+      "trading_fee_usdc": null,
+      "receiver_market_value_is_estimate": true
+    }
+  },
+  {
+    "route_id": "bank_wire_10000",
+    "route_name": "Taiwan Bank Wire",
+    "route_type": "traditional",
+    "exchange": null,
+    "network": null,
+    "receiver_scenario": null,
+    "quantity_mode": null,
+    "payment_amount_usd": "10000",
+    "sender_required_twd": {
+      "low": "312500.000",
+      "base": "312500.000",
+      "high": "312500.000"
+    },
+    "total_cost_usd": {
+      "low": "3.201024327784891165172855314",
+      "base": "23.20102432778489116517285531",
+      "high": "43.20102432778489116517285531"
+    },
+    "effective_cost_rate": {
+      "low": "0.0003201024327784891165172855314",
+      "base": "0.002320102432778489116517285531",
+      "high": "0.004320102432778489116517285531"
+    },
+    "receiver_amount_usd": {
+      "low": "10000",
+      "base": "9980",
+      "high": "9960"
+    },
+    "receiver_amount_usdc": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "settlement_time": {
+      "low": "0.5",
+      "base": "1",
+      "high": "3"
+    },
+    "blockchain_confirmation_estimate": null,
+    "end_to_end_settlement_estimate": {
+      "low": "0.5",
+      "base": "1",
+      "high": "3"
+    },
+    "cost_components": [
+      {
+        "name": "fx_markup",
+        "category": "bank_wire",
+        "amount": "3.201024327784891165172855314",
+        "currency": "USD",
+        "status": "known",
+        "source_type": "live_api",
+        "source_name": "bank_of_taiwan",
+        "source_url": "https://rate.bot.com.tw/xrt/flcsv/0/day",
+        "observed_at": "2026-06-19T14:37:10.050308Z",
+        "effective_date": null,
+        "freshness_status": "observed",
+        "notes": "Calculated from observed sell rate versus midpoint using observed_sell_rate."
+      },
+      {
+        "name": "bank_handling_fee",
+        "category": "bank_wire",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "Generic benchmark excludes bank-specific handling fees because no verified bank-specific route is configured."
+      },
+      {
+        "name": "cable_fee",
+        "category": "bank_wire",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "Generic benchmark excludes bank-specific cable fees because no verified bank-specific route is configured."
+      },
+      {
+        "name": "correspondent_bank_fee",
+        "category": "bank_wire",
+        "amount": "20",
+        "currency": "USD",
+        "status": "variable",
+        "source_type": "public_proxy",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "Variable receiver-side fee proxy preserved from phase 1."
+      },
+      {
+        "name": "beneficiary_bank_fee",
+        "category": "bank_wire",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": null,
+        "freshness_status": "reviewed",
+        "notes": "Combined with correspondent fee proxy."
+      }
+    ],
+    "confidence_score": "93.00",
+    "confidence_level": "high",
+    "confidence_breakdown": {
+      "data_completeness": "40",
+      "data_freshness": "25",
+      "source_reliability": "16",
+      "assumption_burden": "12"
+    },
+    "confidence_warnings": [
+      "variable correspondent/beneficiary fee"
+    ],
+    "data_status": "complete",
+    "is_rankable": true,
+    "warnings": [
+      "Generic bank-wire benchmark; bank-specific fees may vary.",
+      "variable correspondent/beneficiary fee"
+    ],
+    "route_steps": [
+      "TWD funding",
+      "Bank FX conversion",
+      "International wire",
+      "Correspondent/beneficiary bank processing"
+    ],
+    "skipped_reason": null,
+    "calculated_at": "2026-06-19T14:37:10.097904Z",
+    "details": {
+      "fx_method": "observed_sell_rate"
+    }
+  },
+  {
+    "route_id": "max_ethereum_supplier_accepts_usdc_nominal_10000",
+    "route_name": "MAX -> USDC -> Ethereum -> USDC",
+    "route_type": "stablecoin",
+    "exchange": "max",
+    "network": "ethereum",
+    "receiver_scenario": "supplier_accepts_usdc",
+    "quantity_mode": "nominal",
+    "payment_amount_usd": "10000",
+    "sender_required_twd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "total_cost_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "effective_cost_rate": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usdc": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "settlement_time": {
+      "low": "0.271",
+      "base": "1.105",
+      "high": "2.52"
+    },
+    "blockchain_confirmation_estimate": {
+      "low": "0.001",
+      "base": "0.005",
+      "high": "0.02"
+    },
+    "end_to_end_settlement_estimate": {
+      "low": "0.271",
+      "base": "1.105",
+      "high": "2.52"
+    },
+    "cost_components": [
+      {
+        "name": "cex_spread_and_slippage",
+        "category": "stablecoin_onramp",
+        "amount": "3.681177976952624839948783611",
+        "currency": "USD",
+        "status": "known",
+        "source_type": "live_api",
+        "source_name": "max_exchange",
+        "source_url": null,
+        "observed_at": "2026-06-19T14:37:10.057812Z",
+        "effective_date": null,
+        "freshness_status": "observed",
+        "notes": "Order-book VWAP cost versus USD/TWD midpoint reference."
+      },
+      {
+        "name": "cex_trading_fee",
+        "category": "stablecoin_onramp",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "fee_application=fee_on_quote"
+      },
+      {
+        "name": "cex_withdrawal_fee",
+        "category": "stablecoin_withdrawal",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No verified MAX USDC Ethereum withdrawal fee configured."
+      },
+      {
+        "name": "blockchain_network_fee",
+        "category": "network",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": null,
+        "freshness_status": "not_applicable",
+        "notes": "Default CEX withdrawal route charges exchange withdrawal fee only; no extra wallet-originated transfer is modeled."
+      },
+      {
+        "name": "receiver_offramp_fee",
+        "category": "receiver",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No off-ramp when supplier accepts USDC directly."
+      }
+    ],
+    "confidence_score": "50.00",
+    "confidence_level": "low",
+    "confidence_breakdown": {
+      "data_completeness": "0",
+      "data_freshness": "25",
+      "source_reliability": "12",
+      "assumption_burden": "13"
+    },
+    "confidence_warnings": [
+      "critical route component is missing",
+      "estimated stablecoin settlement timing"
+    ],
+    "data_status": "partial",
+    "is_rankable": false,
+    "warnings": [
+      "Exchange account availability, withdrawal eligibility, and receiver acceptance are assumed.",
+      "Exchange trading fee is missing; route is partial and non-rankable.",
+      "Exchange withdrawal fee is missing; route is partial and non-rankable.",
+      "critical route component is missing",
+      "estimated stablecoin settlement timing"
+    ],
+    "route_steps": [
+      "TWD funding",
+      "USDC purchase",
+      "Exchange withdrawal",
+      "Blockchain settlement"
+    ],
+    "skipped_reason": null,
+    "calculated_at": "2026-06-19T14:37:10.097904Z",
+    "details": {
+      "target_usdc": "10000",
+      "quantity_mode": "nominal",
+      "best_ask": "31.240",
+      "filled_quantity": "10000",
+      "unfilled_quantity": "0",
+      "vwap": "31.2515",
+      "slippage_bps": "3.681177976952624839948783611",
+      "trading_fee_twd": null,
+      "trading_fee_usd": null,
+      "trading_fee_usdc": null,
+      "receiver_market_value_is_estimate": true
+    }
+  },
+  {
+    "route_id": "max_ethereum_supplier_requires_usd_nominal_10000",
+    "route_name": "MAX -> USDC -> Ethereum -> USD",
+    "route_type": "stablecoin",
+    "exchange": "max",
+    "network": "ethereum",
+    "receiver_scenario": "supplier_requires_usd",
+    "quantity_mode": "nominal",
+    "payment_amount_usd": "10000",
+    "sender_required_twd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "total_cost_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "effective_cost_rate": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usdc": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "settlement_time": {
+      "low": "0.771",
+      "base": "2.105",
+      "high": "4.52"
+    },
+    "blockchain_confirmation_estimate": {
+      "low": "0.001",
+      "base": "0.005",
+      "high": "0.02"
+    },
+    "end_to_end_settlement_estimate": {
+      "low": "0.771",
+      "base": "2.105",
+      "high": "4.52"
+    },
+    "cost_components": [
+      {
+        "name": "cex_spread_and_slippage",
+        "category": "stablecoin_onramp",
+        "amount": "3.681177976952624839948783611",
+        "currency": "USD",
+        "status": "known",
+        "source_type": "live_api",
+        "source_name": "max_exchange",
+        "source_url": null,
+        "observed_at": "2026-06-19T14:37:10.057812Z",
+        "effective_date": null,
+        "freshness_status": "observed",
+        "notes": "Order-book VWAP cost versus USD/TWD midpoint reference."
+      },
+      {
+        "name": "cex_trading_fee",
+        "category": "stablecoin_onramp",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "fee_application=fee_on_quote"
+      },
+      {
+        "name": "cex_withdrawal_fee",
+        "category": "stablecoin_withdrawal",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No verified MAX USDC Ethereum withdrawal fee configured."
+      },
+      {
+        "name": "blockchain_network_fee",
+        "category": "network",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": null,
+        "freshness_status": "not_applicable",
+        "notes": "Default CEX withdrawal route charges exchange withdrawal fee only; no extra wallet-originated transfer is modeled."
+      },
+      {
+        "name": "receiver_offramp_fee",
+        "category": "receiver",
+        "amount": "0",
+        "currency": "USD",
+        "status": "estimated",
+        "source_type": "public_proxy",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "Estimated public-data scenario. Eligibility and bank receiving fees may vary."
+      }
+    ],
+    "confidence_score": "49.00",
+    "confidence_level": "low",
+    "confidence_breakdown": {
+      "data_completeness": "0",
+      "data_freshness": "25",
+      "source_reliability": "12",
+      "assumption_burden": "12"
+    },
+    "confidence_warnings": [
+      "critical route component is missing",
+      "estimated stablecoin settlement timing"
+    ],
+    "data_status": "partial",
+    "is_rankable": false,
+    "warnings": [
+      "Exchange account availability, withdrawal eligibility, and receiver acceptance are assumed.",
+      "Exchange trading fee is missing; route is partial and non-rankable.",
+      "Exchange withdrawal fee is missing; route is partial and non-rankable.",
+      "critical route component is missing",
+      "estimated stablecoin settlement timing"
+    ],
+    "route_steps": [
+      "TWD funding",
+      "USDC purchase",
+      "Exchange withdrawal",
+      "Blockchain settlement",
+      "Optional receiver off-ramp"
+    ],
+    "skipped_reason": null,
+    "calculated_at": "2026-06-19T14:37:10.097904Z",
+    "details": {
+      "target_usdc": "10000",
+      "quantity_mode": "nominal",
+      "best_ask": "31.240",
+      "filled_quantity": "10000",
+      "unfilled_quantity": "0",
+      "vwap": "31.2515",
+      "slippage_bps": "3.681177976952624839948783611",
+      "trading_fee_twd": null,
+      "trading_fee_usd": null,
+      "trading_fee_usdc": null,
+      "receiver_market_value_is_estimate": true
+    }
+  },
+  {
+    "route_id": "bitopro_ethereum_supplier_accepts_usdc_nominal_10000",
+    "route_name": "BitoPro -> USDC -> Ethereum -> USDC",
+    "route_type": "stablecoin",
+    "exchange": "bitopro",
+    "network": "ethereum",
+    "receiver_scenario": "supplier_accepts_usdc",
+    "quantity_mode": "nominal",
+    "payment_amount_usd": "10000",
+    "sender_required_twd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "total_cost_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "effective_cost_rate": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usdc": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "settlement_time": {
+      "low": "0.271",
+      "base": "1.105",
+      "high": "2.52"
+    },
+    "blockchain_confirmation_estimate": {
+      "low": "0.001",
+      "base": "0.005",
+      "high": "0.02"
+    },
+    "end_to_end_settlement_estimate": {
+      "low": "0.271",
+      "base": "1.105",
+      "high": "2.52"
+    },
+    "cost_components": [
+      {
+        "name": "cex_spread_and_slippage",
+        "category": "stablecoin_onramp",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "live_api",
+        "source_name": "bitopro",
+        "source_url": null,
+        "observed_at": "2026-06-19T14:37:10.059407Z",
+        "effective_date": null,
+        "freshness_status": "observed",
+        "notes": "Order-book VWAP cost versus USD/TWD midpoint reference."
+      },
+      {
+        "name": "cex_trading_fee",
+        "category": "stablecoin_onramp",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "fee_application=fee_on_quote"
+      },
+      {
+        "name": "cex_withdrawal_fee",
+        "category": "stablecoin_withdrawal",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No verified BitoPro USDC Ethereum withdrawal fee configured."
+      },
+      {
+        "name": "blockchain_network_fee",
+        "category": "network",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": null,
+        "freshness_status": "not_applicable",
+        "notes": "Default CEX withdrawal route charges exchange withdrawal fee only; no extra wallet-originated transfer is modeled."
+      },
+      {
+        "name": "receiver_offramp_fee",
+        "category": "receiver",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No off-ramp when supplier accepts USDC directly."
+      }
+    ],
+    "confidence_score": "0",
+    "confidence_level": "insufficient",
+    "confidence_breakdown": {
+      "data_completeness": "0",
+      "data_freshness": "0",
+      "source_reliability": "0",
+      "assumption_burden": "0"
+    },
+    "confidence_warnings": [
+      "insufficient order-book liquidity"
+    ],
+    "data_status": "partial",
+    "is_rankable": false,
+    "warnings": [
+      "Exchange account availability, withdrawal eligibility, and receiver acceptance are assumed.",
+      "Insufficient order-book liquidity; unfilled USDC 1300.",
+      "Exchange trading fee is missing; route is partial and non-rankable.",
+      "Exchange withdrawal fee is missing; route is partial and non-rankable.",
+      "insufficient order-book liquidity"
+    ],
+    "route_steps": [
+      "TWD funding",
+      "USDC purchase",
+      "Exchange withdrawal",
+      "Blockchain settlement"
+    ],
+    "skipped_reason": null,
+    "calculated_at": "2026-06-19T14:37:10.097904Z",
+    "details": {
+      "target_usdc": "10000",
+      "quantity_mode": "nominal",
+      "best_ask": "31.235",
+      "filled_quantity": "8700",
+      "unfilled_quantity": "1300",
+      "vwap": "31.24247126436781609195402299",
+      "slippage_bps": "2.391952735013956124226985753",
+      "trading_fee_twd": null,
+      "trading_fee_usd": null,
+      "trading_fee_usdc": null,
+      "receiver_market_value_is_estimate": true
+    }
+  },
+  {
+    "route_id": "bitopro_ethereum_supplier_requires_usd_nominal_10000",
+    "route_name": "BitoPro -> USDC -> Ethereum -> USD",
+    "route_type": "stablecoin",
+    "exchange": "bitopro",
+    "network": "ethereum",
+    "receiver_scenario": "supplier_requires_usd",
+    "quantity_mode": "nominal",
+    "payment_amount_usd": "10000",
+    "sender_required_twd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "total_cost_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "effective_cost_rate": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usdc": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "settlement_time": {
+      "low": "0.771",
+      "base": "2.105",
+      "high": "4.52"
+    },
+    "blockchain_confirmation_estimate": {
+      "low": "0.001",
+      "base": "0.005",
+      "high": "0.02"
+    },
+    "end_to_end_settlement_estimate": {
+      "low": "0.771",
+      "base": "2.105",
+      "high": "4.52"
+    },
+    "cost_components": [
+      {
+        "name": "cex_spread_and_slippage",
+        "category": "stablecoin_onramp",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "live_api",
+        "source_name": "bitopro",
+        "source_url": null,
+        "observed_at": "2026-06-19T14:37:10.059407Z",
+        "effective_date": null,
+        "freshness_status": "observed",
+        "notes": "Order-book VWAP cost versus USD/TWD midpoint reference."
+      },
+      {
+        "name": "cex_trading_fee",
+        "category": "stablecoin_onramp",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "fee_application=fee_on_quote"
+      },
+      {
+        "name": "cex_withdrawal_fee",
+        "category": "stablecoin_withdrawal",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No verified BitoPro USDC Ethereum withdrawal fee configured."
+      },
+      {
+        "name": "blockchain_network_fee",
+        "category": "network",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": null,
+        "freshness_status": "not_applicable",
+        "notes": "Default CEX withdrawal route charges exchange withdrawal fee only; no extra wallet-originated transfer is modeled."
+      },
+      {
+        "name": "receiver_offramp_fee",
+        "category": "receiver",
+        "amount": "0",
+        "currency": "USD",
+        "status": "estimated",
+        "source_type": "public_proxy",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "Estimated public-data scenario. Eligibility and bank receiving fees may vary."
+      }
+    ],
+    "confidence_score": "0",
+    "confidence_level": "insufficient",
+    "confidence_breakdown": {
+      "data_completeness": "0",
+      "data_freshness": "0",
+      "source_reliability": "0",
+      "assumption_burden": "0"
+    },
+    "confidence_warnings": [
+      "insufficient order-book liquidity"
+    ],
+    "data_status": "partial",
+    "is_rankable": false,
+    "warnings": [
+      "Exchange account availability, withdrawal eligibility, and receiver acceptance are assumed.",
+      "Insufficient order-book liquidity; unfilled USDC 1300.",
+      "Exchange trading fee is missing; route is partial and non-rankable.",
+      "Exchange withdrawal fee is missing; route is partial and non-rankable.",
+      "insufficient order-book liquidity"
+    ],
+    "route_steps": [
+      "TWD funding",
+      "USDC purchase",
+      "Exchange withdrawal",
+      "Blockchain settlement",
+      "Optional receiver off-ramp"
+    ],
+    "skipped_reason": null,
+    "calculated_at": "2026-06-19T14:37:10.097904Z",
+    "details": {
+      "target_usdc": "10000",
+      "quantity_mode": "nominal",
+      "best_ask": "31.235",
+      "filled_quantity": "8700",
+      "unfilled_quantity": "1300",
+      "vwap": "31.24247126436781609195402299",
+      "slippage_bps": "2.391952735013956124226985753",
+      "trading_fee_twd": null,
+      "trading_fee_usd": null,
+      "trading_fee_usdc": null,
+      "receiver_market_value_is_estimate": true
+    }
+  },
+  {
+    "route_id": "bank_wire_50000",
+    "route_name": "Taiwan Bank Wire",
+    "route_type": "traditional",
+    "exchange": null,
+    "network": null,
+    "receiver_scenario": null,
+    "quantity_mode": null,
+    "payment_amount_usd": "50000",
+    "sender_required_twd": {
+      "low": "1562500.000",
+      "base": "1562500.000",
+      "high": "1562500.000"
+    },
+    "total_cost_usd": {
+      "low": "16.00512163892445582586427657",
+      "base": "36.00512163892445582586427657",
+      "high": "56.00512163892445582586427657"
+    },
+    "effective_cost_rate": {
+      "low": "0.0003201024327784891165172855314",
+      "base": "0.0007201024327784891165172855314",
+      "high": "0.001120102432778489116517285531"
+    },
+    "receiver_amount_usd": {
+      "low": "50000",
+      "base": "49980",
+      "high": "49960"
+    },
+    "receiver_amount_usdc": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "settlement_time": {
+      "low": "0.5",
+      "base": "1",
+      "high": "3"
+    },
+    "blockchain_confirmation_estimate": null,
+    "end_to_end_settlement_estimate": {
+      "low": "0.5",
+      "base": "1",
+      "high": "3"
+    },
+    "cost_components": [
+      {
+        "name": "fx_markup",
+        "category": "bank_wire",
+        "amount": "16.00512163892445582586427657",
+        "currency": "USD",
+        "status": "known",
+        "source_type": "live_api",
+        "source_name": "bank_of_taiwan",
+        "source_url": "https://rate.bot.com.tw/xrt/flcsv/0/day",
+        "observed_at": "2026-06-19T14:37:10.050308Z",
+        "effective_date": null,
+        "freshness_status": "observed",
+        "notes": "Calculated from observed sell rate versus midpoint using observed_sell_rate."
+      },
+      {
+        "name": "bank_handling_fee",
+        "category": "bank_wire",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "Generic benchmark excludes bank-specific handling fees because no verified bank-specific route is configured."
+      },
+      {
+        "name": "cable_fee",
+        "category": "bank_wire",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "Generic benchmark excludes bank-specific cable fees because no verified bank-specific route is configured."
+      },
+      {
+        "name": "correspondent_bank_fee",
+        "category": "bank_wire",
+        "amount": "20",
+        "currency": "USD",
+        "status": "variable",
+        "source_type": "public_proxy",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "Variable receiver-side fee proxy preserved from phase 1."
+      },
+      {
+        "name": "beneficiary_bank_fee",
+        "category": "bank_wire",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": null,
+        "freshness_status": "reviewed",
+        "notes": "Combined with correspondent fee proxy."
+      }
+    ],
+    "confidence_score": "93.00",
+    "confidence_level": "high",
+    "confidence_breakdown": {
+      "data_completeness": "40",
+      "data_freshness": "25",
+      "source_reliability": "16",
+      "assumption_burden": "12"
+    },
+    "confidence_warnings": [
+      "variable correspondent/beneficiary fee"
+    ],
+    "data_status": "complete",
+    "is_rankable": true,
+    "warnings": [
+      "Generic bank-wire benchmark; bank-specific fees may vary.",
+      "variable correspondent/beneficiary fee"
+    ],
+    "route_steps": [
+      "TWD funding",
+      "Bank FX conversion",
+      "International wire",
+      "Correspondent/beneficiary bank processing"
+    ],
+    "skipped_reason": null,
+    "calculated_at": "2026-06-19T14:37:10.097904Z",
+    "details": {
+      "fx_method": "observed_sell_rate"
+    }
+  },
+  {
+    "route_id": "max_ethereum_supplier_accepts_usdc_nominal_50000",
+    "route_name": "MAX -> USDC -> Ethereum -> USDC",
+    "route_type": "stablecoin",
+    "exchange": "max",
+    "network": "ethereum",
+    "receiver_scenario": "supplier_accepts_usdc",
+    "quantity_mode": "nominal",
+    "payment_amount_usd": "50000",
+    "sender_required_twd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "total_cost_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "effective_cost_rate": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usdc": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "settlement_time": {
+      "low": "0.271",
+      "base": "1.105",
+      "high": "2.52"
+    },
+    "blockchain_confirmation_estimate": {
+      "low": "0.001",
+      "base": "0.005",
+      "high": "0.02"
+    },
+    "end_to_end_settlement_estimate": {
+      "low": "0.271",
+      "base": "1.105",
+      "high": "2.52"
+    },
+    "cost_components": [
+      {
+        "name": "cex_spread_and_slippage",
+        "category": "stablecoin_onramp",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "live_api",
+        "source_name": "max_exchange",
+        "source_url": null,
+        "observed_at": "2026-06-19T14:37:10.057812Z",
+        "effective_date": null,
+        "freshness_status": "observed",
+        "notes": "Order-book VWAP cost versus USD/TWD midpoint reference."
+      },
+      {
+        "name": "cex_trading_fee",
+        "category": "stablecoin_onramp",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "fee_application=fee_on_quote"
+      },
+      {
+        "name": "cex_withdrawal_fee",
+        "category": "stablecoin_withdrawal",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No verified MAX USDC Ethereum withdrawal fee configured."
+      },
+      {
+        "name": "blockchain_network_fee",
+        "category": "network",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": null,
+        "freshness_status": "not_applicable",
+        "notes": "Default CEX withdrawal route charges exchange withdrawal fee only; no extra wallet-originated transfer is modeled."
+      },
+      {
+        "name": "receiver_offramp_fee",
+        "category": "receiver",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No off-ramp when supplier accepts USDC directly."
+      }
+    ],
+    "confidence_score": "0",
+    "confidence_level": "insufficient",
+    "confidence_breakdown": {
+      "data_completeness": "0",
+      "data_freshness": "0",
+      "source_reliability": "0",
+      "assumption_burden": "0"
+    },
+    "confidence_warnings": [
+      "insufficient order-book liquidity"
+    ],
+    "data_status": "partial",
+    "is_rankable": false,
+    "warnings": [
+      "Exchange account availability, withdrawal eligibility, and receiver acceptance are assumed.",
+      "Insufficient order-book liquidity; unfilled USDC 31500.",
+      "Exchange trading fee is missing; route is partial and non-rankable.",
+      "Exchange withdrawal fee is missing; route is partial and non-rankable.",
+      "insufficient order-book liquidity"
+    ],
+    "route_steps": [
+      "TWD funding",
+      "USDC purchase",
+      "Exchange withdrawal",
+      "Blockchain settlement"
+    ],
+    "skipped_reason": null,
+    "calculated_at": "2026-06-19T14:37:10.097904Z",
+    "details": {
+      "target_usdc": "50000",
+      "quantity_mode": "nominal",
+      "best_ask": "31.240",
+      "filled_quantity": "18500",
+      "unfilled_quantity": "31500",
+      "vwap": "31.260",
+      "slippage_bps": "6.402048655569782330345710627",
+      "trading_fee_twd": null,
+      "trading_fee_usd": null,
+      "trading_fee_usdc": null,
+      "receiver_market_value_is_estimate": true
+    }
+  },
+  {
+    "route_id": "max_ethereum_supplier_requires_usd_nominal_50000",
+    "route_name": "MAX -> USDC -> Ethereum -> USD",
+    "route_type": "stablecoin",
+    "exchange": "max",
+    "network": "ethereum",
+    "receiver_scenario": "supplier_requires_usd",
+    "quantity_mode": "nominal",
+    "payment_amount_usd": "50000",
+    "sender_required_twd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "total_cost_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "effective_cost_rate": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usdc": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "settlement_time": {
+      "low": "0.771",
+      "base": "2.105",
+      "high": "4.52"
+    },
+    "blockchain_confirmation_estimate": {
+      "low": "0.001",
+      "base": "0.005",
+      "high": "0.02"
+    },
+    "end_to_end_settlement_estimate": {
+      "low": "0.771",
+      "base": "2.105",
+      "high": "4.52"
+    },
+    "cost_components": [
+      {
+        "name": "cex_spread_and_slippage",
+        "category": "stablecoin_onramp",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "live_api",
+        "source_name": "max_exchange",
+        "source_url": null,
+        "observed_at": "2026-06-19T14:37:10.057812Z",
+        "effective_date": null,
+        "freshness_status": "observed",
+        "notes": "Order-book VWAP cost versus USD/TWD midpoint reference."
+      },
+      {
+        "name": "cex_trading_fee",
+        "category": "stablecoin_onramp",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "fee_application=fee_on_quote"
+      },
+      {
+        "name": "cex_withdrawal_fee",
+        "category": "stablecoin_withdrawal",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No verified MAX USDC Ethereum withdrawal fee configured."
+      },
+      {
+        "name": "blockchain_network_fee",
+        "category": "network",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": null,
+        "freshness_status": "not_applicable",
+        "notes": "Default CEX withdrawal route charges exchange withdrawal fee only; no extra wallet-originated transfer is modeled."
+      },
+      {
+        "name": "receiver_offramp_fee",
+        "category": "receiver",
+        "amount": "0",
+        "currency": "USD",
+        "status": "estimated",
+        "source_type": "public_proxy",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "Estimated public-data scenario. Eligibility and bank receiving fees may vary."
+      }
+    ],
+    "confidence_score": "0",
+    "confidence_level": "insufficient",
+    "confidence_breakdown": {
+      "data_completeness": "0",
+      "data_freshness": "0",
+      "source_reliability": "0",
+      "assumption_burden": "0"
+    },
+    "confidence_warnings": [
+      "insufficient order-book liquidity"
+    ],
+    "data_status": "partial",
+    "is_rankable": false,
+    "warnings": [
+      "Exchange account availability, withdrawal eligibility, and receiver acceptance are assumed.",
+      "Insufficient order-book liquidity; unfilled USDC 31500.",
+      "Exchange trading fee is missing; route is partial and non-rankable.",
+      "Exchange withdrawal fee is missing; route is partial and non-rankable.",
+      "insufficient order-book liquidity"
+    ],
+    "route_steps": [
+      "TWD funding",
+      "USDC purchase",
+      "Exchange withdrawal",
+      "Blockchain settlement",
+      "Optional receiver off-ramp"
+    ],
+    "skipped_reason": null,
+    "calculated_at": "2026-06-19T14:37:10.097904Z",
+    "details": {
+      "target_usdc": "50000",
+      "quantity_mode": "nominal",
+      "best_ask": "31.240",
+      "filled_quantity": "18500",
+      "unfilled_quantity": "31500",
+      "vwap": "31.260",
+      "slippage_bps": "6.402048655569782330345710627",
+      "trading_fee_twd": null,
+      "trading_fee_usd": null,
+      "trading_fee_usdc": null,
+      "receiver_market_value_is_estimate": true
+    }
+  },
+  {
+    "route_id": "bitopro_ethereum_supplier_accepts_usdc_nominal_50000",
+    "route_name": "BitoPro -> USDC -> Ethereum -> USDC",
+    "route_type": "stablecoin",
+    "exchange": "bitopro",
+    "network": "ethereum",
+    "receiver_scenario": "supplier_accepts_usdc",
+    "quantity_mode": "nominal",
+    "payment_amount_usd": "50000",
+    "sender_required_twd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "total_cost_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "effective_cost_rate": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usdc": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "settlement_time": {
+      "low": "0.271",
+      "base": "1.105",
+      "high": "2.52"
+    },
+    "blockchain_confirmation_estimate": {
+      "low": "0.001",
+      "base": "0.005",
+      "high": "0.02"
+    },
+    "end_to_end_settlement_estimate": {
+      "low": "0.271",
+      "base": "1.105",
+      "high": "2.52"
+    },
+    "cost_components": [
+      {
+        "name": "cex_spread_and_slippage",
+        "category": "stablecoin_onramp",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "live_api",
+        "source_name": "bitopro",
+        "source_url": null,
+        "observed_at": "2026-06-19T14:37:10.059407Z",
+        "effective_date": null,
+        "freshness_status": "observed",
+        "notes": "Order-book VWAP cost versus USD/TWD midpoint reference."
+      },
+      {
+        "name": "cex_trading_fee",
+        "category": "stablecoin_onramp",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "fee_application=fee_on_quote"
+      },
+      {
+        "name": "cex_withdrawal_fee",
+        "category": "stablecoin_withdrawal",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No verified BitoPro USDC Ethereum withdrawal fee configured."
+      },
+      {
+        "name": "blockchain_network_fee",
+        "category": "network",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": null,
+        "freshness_status": "not_applicable",
+        "notes": "Default CEX withdrawal route charges exchange withdrawal fee only; no extra wallet-originated transfer is modeled."
+      },
+      {
+        "name": "receiver_offramp_fee",
+        "category": "receiver",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No off-ramp when supplier accepts USDC directly."
+      }
+    ],
+    "confidence_score": "0",
+    "confidence_level": "insufficient",
+    "confidence_breakdown": {
+      "data_completeness": "0",
+      "data_freshness": "0",
+      "source_reliability": "0",
+      "assumption_burden": "0"
+    },
+    "confidence_warnings": [
+      "insufficient order-book liquidity"
+    ],
+    "data_status": "partial",
+    "is_rankable": false,
+    "warnings": [
+      "Exchange account availability, withdrawal eligibility, and receiver acceptance are assumed.",
+      "Insufficient order-book liquidity; unfilled USDC 41300.",
+      "Exchange trading fee is missing; route is partial and non-rankable.",
+      "Exchange withdrawal fee is missing; route is partial and non-rankable.",
+      "insufficient order-book liquidity"
+    ],
+    "route_steps": [
+      "TWD funding",
+      "USDC purchase",
+      "Exchange withdrawal",
+      "Blockchain settlement"
+    ],
+    "skipped_reason": null,
+    "calculated_at": "2026-06-19T14:37:10.097904Z",
+    "details": {
+      "target_usdc": "50000",
+      "quantity_mode": "nominal",
+      "best_ask": "31.235",
+      "filled_quantity": "8700",
+      "unfilled_quantity": "41300",
+      "vwap": "31.24247126436781609195402299",
+      "slippage_bps": "2.391952735013956124226985753",
+      "trading_fee_twd": null,
+      "trading_fee_usd": null,
+      "trading_fee_usdc": null,
+      "receiver_market_value_is_estimate": true
+    }
+  },
+  {
+    "route_id": "bitopro_ethereum_supplier_requires_usd_nominal_50000",
+    "route_name": "BitoPro -> USDC -> Ethereum -> USD",
+    "route_type": "stablecoin",
+    "exchange": "bitopro",
+    "network": "ethereum",
+    "receiver_scenario": "supplier_requires_usd",
+    "quantity_mode": "nominal",
+    "payment_amount_usd": "50000",
+    "sender_required_twd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "total_cost_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "effective_cost_rate": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usd": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "receiver_amount_usdc": {
+      "low": null,
+      "base": null,
+      "high": null
+    },
+    "settlement_time": {
+      "low": "0.771",
+      "base": "2.105",
+      "high": "4.52"
+    },
+    "blockchain_confirmation_estimate": {
+      "low": "0.001",
+      "base": "0.005",
+      "high": "0.02"
+    },
+    "end_to_end_settlement_estimate": {
+      "low": "0.771",
+      "base": "2.105",
+      "high": "4.52"
+    },
+    "cost_components": [
+      {
+        "name": "cex_spread_and_slippage",
+        "category": "stablecoin_onramp",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "live_api",
+        "source_name": "bitopro",
+        "source_url": null,
+        "observed_at": "2026-06-19T14:37:10.059407Z",
+        "effective_date": null,
+        "freshness_status": "observed",
+        "notes": "Order-book VWAP cost versus USD/TWD midpoint reference."
+      },
+      {
+        "name": "cex_trading_fee",
+        "category": "stablecoin_onramp",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "fee_application=fee_on_quote"
+      },
+      {
+        "name": "cex_withdrawal_fee",
+        "category": "stablecoin_withdrawal",
+        "amount": null,
+        "currency": "USD",
+        "status": "missing",
+        "source_type": "missing",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "No verified BitoPro USDC Ethereum withdrawal fee configured."
+      },
+      {
+        "name": "blockchain_network_fee",
+        "category": "network",
+        "amount": "0",
+        "currency": "USD",
+        "status": "not_applicable",
+        "source_type": "configured_assumption",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": null,
+        "freshness_status": "not_applicable",
+        "notes": "Default CEX withdrawal route charges exchange withdrawal fee only; no extra wallet-originated transfer is modeled."
+      },
+      {
+        "name": "receiver_offramp_fee",
+        "category": "receiver",
+        "amount": "0",
+        "currency": "USD",
+        "status": "estimated",
+        "source_type": "public_proxy",
+        "source_name": "manual_fees",
+        "source_url": null,
+        "observed_at": null,
+        "effective_date": "2026-06-18",
+        "freshness_status": "reviewed",
+        "notes": "Estimated public-data scenario. Eligibility and bank receiving fees may vary."
+      }
+    ],
+    "confidence_score": "0",
+    "confidence_level": "insufficient",
+    "confidence_breakdown": {
+      "data_completeness": "0",
+      "data_freshness": "0",
+      "source_reliability": "0",
+      "assumption_burden": "0"
+    },
+    "confidence_warnings": [
+      "insufficient order-book liquidity"
+    ],
+    "data_status": "partial",
+    "is_rankable": false,
+    "warnings": [
+      "Exchange account availability, withdrawal eligibility, and receiver acceptance are assumed.",
+      "Insufficient order-book liquidity; unfilled USDC 41300.",
+      "Exchange trading fee is missing; route is partial and non-rankable.",
+      "Exchange withdrawal fee is missing; route is partial and non-rankable.",
+      "insufficient order-book liquidity"
+    ],
+    "route_steps": [
+      "TWD funding",
+      "USDC purchase",
+      "Exchange withdrawal",
+      "Blockchain settlement",
+      "Optional receiver off-ramp"
+    ],
+    "skipped_reason": null,
+    "calculated_at": "2026-06-19T14:37:10.097904Z",
+    "details": {
+      "target_usdc": "50000",
+      "quantity_mode": "nominal",
+      "best_ask": "31.235",
+      "filled_quantity": "8700",
+      "unfilled_quantity": "41300",
+      "vwap": "31.24247126436781609195402299",
+      "slippage_bps": "2.391952735013956124226985753",
+      "trading_fee_twd": null,
+      "trading_fee_usd": null,
+      "trading_fee_usdc": null,
+      "receiver_market_value_is_estimate": true
+    }
+  }
+]

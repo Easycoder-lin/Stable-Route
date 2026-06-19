@@ -1,0 +1,4 @@
+collected_at,evidence_role,industry,industry_share,industry_sme_count,is_customer_count,limitation,sme_employment,source_page_or_table,source_url,total_sme_count,year
+2026-06-19T14:37:10.558959Z,market_size_context,Manufacturing,0.0879,145000,False,SME counts are broad context and do not identify StableRoute customers or cross-border-payment behavior.,9200000,Sample table 1,https://www.moeasmea.gov.tw/,1650000,2024
+2026-06-19T14:37:10.558959Z,market_size_context,Wholesale and Retail,0.4788,790000,False,SME counts are broad context and do not identify StableRoute customers or cross-border-payment behavior.,9200000,Sample table 1,https://www.moeasmea.gov.tw/,1650000,2024
+2026-06-19T14:37:10.558959Z,market_size_context,Information and Communication,0.0315,52000,False,SME counts are broad context and do not identify StableRoute customers or cross-border-payment behavior.,9200000,Sample table 1,https://www.moeasmea.gov.tw/,1650000,2024

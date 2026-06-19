@@ -1,0 +1,22 @@
+project:
+  title: "StableRoute"
+  subtitle: "A Data-Driven Stablecoin Cross-Border Settlement Intelligence Platform"
+
+student:
+  name: ""
+  student_id: ""
+
+course:
+  name: "Big Data Systems"
+  semester: "Spring 2026"
+  university: "National Taiwan University"
+
+repository:
+  github_url: ""
+
+deployment:
+  live_url: ""
+
+report:
+  output_filename: ""
+  generated_at: ""

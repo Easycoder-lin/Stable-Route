@@ -1,0 +1,48 @@
+shared:
+  usd_twd_rate: 31.5
+  working_hours_per_month: 176
+  monthly_labor_cost_twd: 50643
+  labor_cost_source_url: https://eng.stat.gov.tw/
+  pricing_benchmark_source_url: data/manual/demand/competitor_pricing.csv
+
+scenarios:
+  conservative:
+    payments_per_month: 5
+    average_payment_usd: 5000
+    route_saving_bps: 5
+    minutes_saved_per_payment: 15
+    hidden_fee_events_avoided: 0
+    hidden_fee_usd: 20
+    value_capture_rate: 0.15
+  base_sme:
+    payments_per_month: 10
+    average_payment_usd: 10000
+    route_saving_bps: 10
+    minutes_saved_per_payment: 20
+    hidden_fee_events_avoided: 1
+    hidden_fee_usd: 20
+    value_capture_rate: 0.20
+  high_usage:
+    payments_per_month: 20
+    average_payment_usd: 20000
+    route_saving_bps: 15
+    minutes_saved_per_payment: 20
+    hidden_fee_events_avoided: 2
+    hidden_fee_usd: 20
+    value_capture_rate: 0.20
+
+market_size:
+  sam_proxy_percentages:
+    conservative: 0.5
+    base: 1.0
+    high: 3.0
+  som_customer_counts: [10, 50, 100, 500]
+
+unit_economics:
+  monthly_price_twd: 2000
+  monthly_data_api_cost_twd: 3000
+  monthly_hosting_cost_twd: 1000
+  manual_data_maintenance_hours: 8
+  hourly_labor_cost_twd: 288
+  support_cost_per_customer_twd: 200
+  customer_count: 50

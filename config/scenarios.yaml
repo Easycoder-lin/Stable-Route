@@ -1,0 +1,8 @@
+payment_amounts_usd:
+  - 1000
+  - 5000
+  - 10000
+  - 50000
+
+notes:
+  target_usdc_quantity: "For phase 1, target USDC quantity is approximated as equal to the USD payment amount before fees and peg deviation."

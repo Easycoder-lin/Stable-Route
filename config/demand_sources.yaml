@@ -1,0 +1,113 @@
+sources:
+  - source_id: tw_moea_sme_statistics
+    name: Taiwan SME Statistics
+    owner: Ministry of Economic Affairs, Taiwan
+    category: sme_market
+    source_url: https://www.moeasmea.gov.tw/
+    access_method: manual_fixture
+    format: csv
+    update_frequency: annual
+    collection_frequency: per_project_run
+    official_status: official_government
+    reliability_level: primary_official
+    terms_review_status: manual_download_only
+    robots_review_status: not_applicable
+    requires_manual_import: true
+    enabled: true
+    notes: "Used as market-size context only; SME counts are not customer counts."
+  - source_id: tw_us_trade_sample
+    name: Taiwan-United States Trade Statistics
+    owner: Taiwan Ministry of Finance Customs Administration
+    category: trade_corridor
+    source_url: https://portal.sw.nat.gov.tw/
+    access_method: manual_fixture
+    format: csv
+    update_frequency: monthly
+    collection_frequency: per_project_run
+    official_status: official_government
+    reliability_level: primary_official
+    terms_review_status: manual_download_only
+    robots_review_status: not_applicable
+    requires_manual_import: true
+    enabled: true
+    notes: "Aggregate trade values are not SME supplier-payment volume."
+  - source_id: central_bank_fx_flow_sample
+    name: Foreign Exchange Receipts and Disbursements
+    owner: Central Bank of the Republic of China (Taiwan)
+    category: foreign_exchange_flow
+    source_url: https://www.cbc.gov.tw/
+    access_method: manual_fixture
+    format: csv
+    update_frequency: monthly
+    collection_frequency: per_project_run
+    official_status: official_government
+    reliability_level: primary_official
+    terms_review_status: manual_download_only
+    robots_review_status: not_applicable
+    requires_manual_import: true
+    enabled: true
+    notes: "Macroeconomic context only; not StableRoute revenue."
+  - source_id: public_fee_benchmarks
+    name: Public Payment Fee Benchmarks
+    owner: Multiple providers
+    category: bank_fee
+    source_url: data/manual/demand/public_fee_benchmarks.csv
+    access_method: manual_import
+    format: csv
+    update_frequency: ad_hoc
+    collection_frequency: per_project_run
+    official_status: mixed_public
+    reliability_level: manual_proxy
+    terms_review_status: approved
+    robots_review_status: not_applicable
+    requires_manual_import: true
+    enabled: true
+    notes: "Structured facts only; public list prices may differ from negotiated enterprise pricing."
+  - source_id: manual_painpoints
+    name: Approved Public Pain-Point Samples
+    owner: Project author
+    category: public_user_feedback
+    source_url: data/manual/demand/public_painpoints.csv
+    access_method: manual_import
+    format: csv
+    update_frequency: ad_hoc
+    collection_frequency: per_project_run
+    official_status: user_generated_public
+    reliability_level: public_user_generated
+    terms_review_status: approved
+    robots_review_status: not_applicable
+    requires_manual_import: true
+    enabled: true
+    notes: "Optional. Empty input is valid; samples are self-selected and not representative."
+  - source_id: google_trends_manual
+    name: Google Trends Manual Export
+    owner: Google Trends
+    category: public_demand_signal
+    source_url: data/manual/demand/google_trends.csv
+    access_method: manual_import
+    format: csv
+    update_frequency: ad_hoc
+    collection_frequency: per_project_run
+    official_status: public_tool
+    reliability_level: established_aggregator
+    terms_review_status: manual_download_only
+    robots_review_status: not_applicable
+    requires_manual_import: true
+    enabled: true
+    notes: "Relative index only; not converted into customer counts."
+  - source_id: review_required_forum
+    name: Generic Public Forum Search
+    owner: Third-party forums
+    category: public_user_feedback
+    source_url: ""
+    access_method: none
+    format: html
+    update_frequency: unknown
+    collection_frequency: disabled
+    official_status: public_user_generated
+    reliability_level: public_user_generated
+    terms_review_status: review_required
+    robots_review_status: review_required
+    requires_manual_import: false
+    enabled: false
+    notes: "Not scraped automatically because terms and robots status are not approved."

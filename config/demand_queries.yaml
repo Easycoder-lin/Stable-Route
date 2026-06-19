@@ -1,0 +1,15 @@
+queries:
+  zh_tw:
+    - 國際匯款手續費
+    - 海外供應商付款
+    - 中轉銀行費用
+    - 全額到匯
+    - 海外付款延遲
+    - 穩定幣支付
+    - USDC 跨境支付
+  en:
+    - international wire fee
+    - supplier payment fee
+    - correspondent bank fee
+    - stablecoin business payment
+    - USDC cross-border payment

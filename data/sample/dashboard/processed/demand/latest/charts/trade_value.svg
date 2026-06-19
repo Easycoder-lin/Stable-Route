@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="224" role="img">
+<title>Taiwan-US trade value</title>
+<text x="20" y="30" font-size="18">Taiwan-US trade value</text>
+<text x="20" y="75" font-size="12">2023 exports</text>
+<rect x="190" y="60" width="481" height="20" fill="#2f6f73" />
+<text x="681" y="75" font-size="12">76000000000 USD</text>
+<text x="20" y="111" font-size="12">2024 exports</text>
+<rect x="190" y="96" width="520" height="20" fill="#2f6f73" />
+<text x="720" y="111" font-size="12">82000000000 USD</text>
+<text x="20" y="147" font-size="12">2023 imports</text>
+<rect x="190" y="132" width="272" height="20" fill="#2f6f73" />
+<text x="472" y="147" font-size="12">43000000000 USD</text>
+<text x="20" y="183" font-size="12">2024 imports</text>
+<rect x="190" y="168" width="291" height="20" fill="#2f6f73" />
+<text x="491" y="183" font-size="12">46000000000 USD</text>
+</svg>

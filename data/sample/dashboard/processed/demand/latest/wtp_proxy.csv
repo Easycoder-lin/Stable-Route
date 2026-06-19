@@ -1,0 +1,4 @@
+avoided_hidden_fee_twd,estimated_wtp_twd,limitation,monthly_economic_value_twd,monthly_payment_volume_usd,recommended_test_price_twd,route_saving_twd,scenario,status,time_saving_twd,value_capture_rate
+0.0,113.0145596590909090909090909,"Estimated willingness to pay proxy, not observed customer intent.",753.4303977272727272727272728,25000,113,393.75,conservative,public_data_proxy,359.6803977272727272727272728,0.15
+630.0,947.8295454545454545454545454,"Estimated willingness to pay proxy, not observed customer intent.",4739.147727272727272727272727,100000,948,3150.0,base_sme,public_data_proxy,959.1477272727272727272727272,0.2
+1260.0,4415.659090909090909090909092,"Estimated willingness to pay proxy, not observed customer intent.",22078.29545454545454545454546,400000,4416,18900.0,high_usage,public_data_proxy,1918.295454545454545454545455,0.2

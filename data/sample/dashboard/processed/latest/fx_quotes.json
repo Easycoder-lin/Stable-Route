@@ -1,0 +1,15 @@
+[
+  {
+    "source": "bank_of_taiwan",
+    "currency_pair": "USD/TWD",
+    "buy_rate": "31.230",
+    "sell_rate": "31.250",
+    "mid_rate": "31.240",
+    "spread": "0.020",
+    "spread_bps": "6.402048655569782330345710627",
+    "one_way_ask_markup_bps": "3.201024327784891165172855314",
+    "quoted_at": "2026-06-18T08:00:00Z",
+    "collected_at": "2026-06-19T14:37:10.050308Z",
+    "source_url": "https://rate.bot.com.tw/xrt/flcsv/0/day"
+  }
+]

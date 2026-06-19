@@ -1,0 +1,199 @@
+metadata:
+  schema_version: "1.0"
+  last_reviewed_at: "2026-06-18"
+  reviewed_by: "StableRoute project team"
+  notes: "Manual assumptions for route-cost modelling. Missing official exchange fees remain null."
+
+bank_wire_defaults:
+  fx_markup_bps:
+    low: 5
+    base: 10
+    high: 16
+    unit: bps
+    status: estimated
+    source_type: public_proxy
+    source_url: "https://rate.bot.com.tw/xrt?Lang=en-US"
+    reviewed_at: "2026-06-18"
+    notes: "Fallback proxy only. Observed Bank of Taiwan sell-rate markup is preferred when available."
+  bank_handling_fee_usd:
+    low: 0
+    base: 0
+    high: 0
+    unit: USD
+    status: not_applicable
+    source_type: configured_assumption
+    source_url: null
+    reviewed_at: "2026-06-18"
+    notes: "Generic benchmark excludes bank-specific handling fees because no verified bank-specific route is configured."
+  cable_fee_usd:
+    low: 0
+    base: 0
+    high: 0
+    unit: USD
+    status: not_applicable
+    source_type: configured_assumption
+    source_url: null
+    reviewed_at: "2026-06-18"
+    notes: "Generic benchmark excludes bank-specific cable fees because no verified bank-specific route is configured."
+  correspondent_and_beneficiary_fee_usd:
+    low: 0
+    base: 20
+    high: 40
+    unit: USD
+    status: variable
+    source_type: public_proxy
+    source_url: null
+    reviewed_at: "2026-06-18"
+    notes: "Variable receiver-side fee proxy preserved from phase 1."
+  settlement_time_business_days:
+    low: 0.5
+    base: 1
+    high: 3
+    unit: business_days
+    status: estimated
+    source_type: public_proxy
+    source_url: null
+    reviewed_at: "2026-06-18"
+    notes: "Generic public-data proxy; bank-specific SLA not configured."
+
+stablecoin_settlement:
+  exchange_funding_compliance_days:
+    low: 0.25
+    base: 1
+    high: 2
+    unit: business_days
+    status: estimated
+    source_type: configured_assumption
+    source_url: null
+    reviewed_at: "2026-06-18"
+    notes: "Represents funding, exchange account checks, and operational processing."
+  exchange_withdrawal_processing_days:
+    low: 0.02
+    base: 0.10
+    high: 0.50
+    unit: business_days
+    status: estimated
+    source_type: configured_assumption
+    source_url: null
+    reviewed_at: "2026-06-18"
+    notes: "Centralized exchange withdrawal processing estimate."
+  blockchain_confirmation_days:
+    ethereum:
+      low: 0.001
+      base: 0.005
+      high: 0.02
+      unit: business_days
+      status: estimated
+      source_type: configured_assumption
+      source_url: null
+      reviewed_at: "2026-06-18"
+      notes: "Approximate confirmation window; not full settlement time."
+    base:
+      low: 0.0005
+      base: 0.002
+      high: 0.01
+      unit: business_days
+      status: estimated
+      source_type: configured_assumption
+      source_url: null
+      reviewed_at: "2026-06-18"
+      notes: "Approximate confirmation window; not full settlement time."
+  off_ramp_processing_days:
+    low: 0.5
+    base: 1
+    high: 2
+    unit: business_days
+    status: estimated
+    source_type: configured_assumption
+    source_url: null
+    reviewed_at: "2026-06-18"
+    notes: "Only applies when supplier requires fiat USD."
+
+stablecoin_offramp:
+  supplier_accepts_usdc:
+    fee_usd:
+      low: 0
+      base: 0
+      high: 0
+      unit: USD
+      status: not_applicable
+      source_type: configured_assumption
+      source_url: null
+      reviewed_at: "2026-06-18"
+      notes: "No off-ramp when supplier accepts USDC directly."
+  supplier_requires_usd:
+    fee_usd:
+      low: 0
+      base: 0
+      high: 15
+      unit: USD
+      status: estimated
+      source_type: public_proxy
+      source_url: null
+      reviewed_at: "2026-06-18"
+      notes: "Estimated public-data scenario. Eligibility and bank receiving fees may vary."
+
+exchange_fees:
+  max:
+    display_name: "MAX"
+    supported_networks:
+      ethereum: true
+      base: false
+    trading_fee_rate:
+      value: null
+      unit: rate
+      fee_application: fee_on_quote
+      status: missing
+      source_type: missing
+      source_url: null
+      reviewed_at: "2026-06-18"
+      notes: "No verified public trading-fee value configured."
+    withdrawal_fees:
+      ethereum:
+        value_usdc: null
+        unit: USDC
+        status: missing
+        source_type: missing
+        source_url: null
+        reviewed_at: "2026-06-18"
+        notes: "No verified MAX USDC Ethereum withdrawal fee configured."
+      base:
+        value_usdc: null
+        unit: USDC
+        status: missing
+        source_type: missing
+        source_url: null
+        reviewed_at: "2026-06-18"
+        notes: "Base route not enabled unless support is verified."
+
+  bitopro:
+    display_name: "BitoPro"
+    supported_networks:
+      ethereum: true
+      base: false
+    trading_fee_rate:
+      value: null
+      unit: rate
+      fee_application: fee_on_quote
+      status: missing
+      source_type: missing
+      source_url: null
+      reviewed_at: "2026-06-18"
+      notes: "No verified public trading-fee value configured."
+    withdrawal_fees:
+      ethereum:
+        value_usdc: null
+        unit: USDC
+        status: missing
+        source_type: missing
+        source_url: null
+        reviewed_at: "2026-06-18"
+        notes: "No verified BitoPro USDC Ethereum withdrawal fee configured."
+      base:
+        value_usdc: null
+        unit: USDC
+        status: missing
+        source_type: missing
+        source_url: null
+        reviewed_at: "2026-06-18"
+        notes: "Base route not enabled unless support is verified."

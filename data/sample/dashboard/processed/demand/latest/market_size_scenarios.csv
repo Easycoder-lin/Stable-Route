@@ -1,0 +1,9 @@
+arr_twd,assumption_percent,customer_count,data_type,monthly_price_twd,notes,scenario,scenario_type,unit,value
+,,,observed_public_data,,Not a customer count.,,TAM_context,SMEs,1650000
+,0.5,,configured_assumption,,,conservative,SAM_proxy,SMEs,8250.0
+,1.0,,configured_assumption,,,base,SAM_proxy,SMEs,16500.0
+,3.0,,configured_assumption,,,high,SAM_proxy,SMEs,49500.0
+113760,,10,calculated_scenario,948,,,SOM_scenario,,
+568800,,50,calculated_scenario,948,,,SOM_scenario,,
+1137600,,100,calculated_scenario,948,,,SOM_scenario,,
+5688000,,500,calculated_scenario,948,,,SOM_scenario,,

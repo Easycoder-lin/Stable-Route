@@ -1,0 +1,4 @@
+provider,product,category,pricing_model,monthly_fee,per_transaction_fee,percentage_fee,free_tier,enterprise_pricing,currency,included_features,source_url,effective_date,comparability_level,limitations
+Wise,Business international payments,international_payment,per_transaction,,0,0.0065,true,false,USD,Payment execution and FX,https://wise.com/,2026-06-18,adjacent,Payment execution provider, not data-only dashboard.
+Airwallex,Business account,business_payment_software,mixed,,0,0.005,false,true,USD,Payments and business account,https://www.airwallex.com/,2026-06-18,adjacent,Enterprise pricing may differ.
+Generic Market Data Tool,FX data subscription,market_data,subscription,49,,,false,false,USD,Market data access,manual_proxy,2026-06-18,analogous,Manual pricing anchor for analogous data service.

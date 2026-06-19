@@ -1,0 +1,206 @@
+{
+  "lowest_base_cost": [
+    {
+      "rank": 1,
+      "route_id": "bank_wire_1000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Lowest base-case cost among complete rankable routes."
+      ]
+    },
+    {
+      "rank": 2,
+      "route_id": "bank_wire_5000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Lowest base-case cost among complete rankable routes."
+      ]
+    },
+    {
+      "rank": 3,
+      "route_id": "bank_wire_10000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Lowest base-case cost among complete rankable routes."
+      ]
+    },
+    {
+      "rank": 4,
+      "route_id": "bank_wire_50000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Lowest base-case cost among complete rankable routes."
+      ]
+    }
+  ],
+  "lowest_high_case_cost": [
+    {
+      "rank": 1,
+      "route_id": "bank_wire_1000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Lowest high-case cost among complete rankable routes."
+      ]
+    },
+    {
+      "rank": 2,
+      "route_id": "bank_wire_5000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Lowest high-case cost among complete rankable routes."
+      ]
+    },
+    {
+      "rank": 3,
+      "route_id": "bank_wire_10000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Lowest high-case cost among complete rankable routes."
+      ]
+    },
+    {
+      "rank": 4,
+      "route_id": "bank_wire_50000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Lowest high-case cost among complete rankable routes."
+      ]
+    }
+  ],
+  "highest_receiver_amount": [
+    {
+      "rank": 1,
+      "route_id": "bank_wire_50000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Highest base-case receiver amount among rankable routes."
+      ]
+    },
+    {
+      "rank": 2,
+      "route_id": "bank_wire_10000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Highest base-case receiver amount among rankable routes."
+      ]
+    },
+    {
+      "rank": 3,
+      "route_id": "bank_wire_5000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Highest base-case receiver amount among rankable routes."
+      ]
+    },
+    {
+      "rank": 4,
+      "route_id": "bank_wire_1000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Highest base-case receiver amount among rankable routes."
+      ]
+    }
+  ],
+  "fastest_estimated_settlement": [
+    {
+      "rank": 1,
+      "route_id": "bank_wire_1000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Fastest base-case end-to-end settlement estimate among rankable routes."
+      ]
+    },
+    {
+      "rank": 2,
+      "route_id": "bank_wire_5000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Fastest base-case end-to-end settlement estimate among rankable routes."
+      ]
+    },
+    {
+      "rank": 3,
+      "route_id": "bank_wire_10000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Fastest base-case end-to-end settlement estimate among rankable routes."
+      ]
+    },
+    {
+      "rank": 4,
+      "route_id": "bank_wire_50000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Fastest base-case end-to-end settlement estimate among rankable routes."
+      ]
+    }
+  ],
+  "highest_confidence": [
+    {
+      "rank": 1,
+      "route_id": "bank_wire_1000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Highest confidence score among rankable routes."
+      ]
+    },
+    {
+      "rank": 2,
+      "route_id": "bank_wire_5000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Highest confidence score among rankable routes."
+      ]
+    },
+    {
+      "rank": 3,
+      "route_id": "bank_wire_10000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Highest confidence score among rankable routes."
+      ]
+    },
+    {
+      "rank": 4,
+      "route_id": "bank_wire_50000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Highest confidence score among rankable routes."
+      ]
+    }
+  ],
+  "balanced": [
+    {
+      "rank": 1,
+      "route_id": "bank_wire_1000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Balanced score = 40% cost, 20% receiver amount, 15% settlement time, 25% confidence."
+      ]
+    },
+    {
+      "rank": 2,
+      "route_id": "bank_wire_5000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Balanced score = 40% cost, 20% receiver amount, 15% settlement time, 25% confidence."
+      ]
+    },
+    {
+      "rank": 3,
+      "route_id": "bank_wire_10000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Balanced score = 40% cost, 20% receiver amount, 15% settlement time, 25% confidence."
+      ]
+    },
+    {
+      "rank": 4,
+      "route_id": "bank_wire_50000",
+      "route_name": "Taiwan Bank Wire",
+      "reason": [
+        "Balanced score = 40% cost, 20% receiver amount, 15% settlement time, 25% confidence."
+      ]
+    }
+  ]
+}

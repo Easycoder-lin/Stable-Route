@@ -1,0 +1,37 @@
+{
+  "pipeline_started_at": "2026-06-19T14:37:10.050262Z",
+  "pipeline_finished_at": "2026-06-19T14:37:10.068198Z",
+  "total_collectors": 6,
+  "successful_collectors": 0,
+  "cached_collectors": 4,
+  "skipped_collectors": 2,
+  "failed_collectors": 0,
+  "partial_collectors": 0,
+  "minimum_viable_dataset_available": true,
+  "network_fee_data_available": false,
+  "errors": [
+    {
+      "source": "etherscan",
+      "error": "missing ETHERSCAN_API_KEY"
+    },
+    {
+      "source": "base_rpc",
+      "error": "missing BASE_RPC_URL"
+    }
+  ],
+  "raw_snapshot_locations": {
+    "bank_of_taiwan": "/home/easycoder/school/BDA_final/data/raw/bank_of_taiwan/2026-06-19/20260619T143710050308Z.json",
+    "max_exchange": "/home/easycoder/school/BDA_final/data/raw/max_exchange/2026-06-19/20260619T143710057812Z.json",
+    "bitopro": "/home/easycoder/school/BDA_final/data/raw/bitopro/2026-06-19/20260619T143710059407Z.json",
+    "coingecko": "/home/easycoder/school/BDA_final/data/raw/coingecko/2026-06-19/20260619T143710062919Z.json",
+    "etherscan": "/home/easycoder/school/BDA_final/data/raw/etherscan/2026-06-19/20260619T143710064876Z.json",
+    "base_rpc": "/home/easycoder/school/BDA_final/data/raw/base_rpc/2026-06-19/20260619T143710066560Z.json"
+  },
+  "output_file_locations": {
+    "fx_quotes.json": "/home/easycoder/school/BDA_final/data/processed/latest/fx_quotes.json",
+    "cex_orderbooks.json": "/home/easycoder/school/BDA_final/data/processed/latest/cex_orderbooks.json",
+    "stablecoin_market.json": "/home/easycoder/school/BDA_final/data/processed/latest/stablecoin_market.json",
+    "network_fees.json": "/home/easycoder/school/BDA_final/data/processed/latest/network_fees.json",
+    "collection_summary.json": "/home/easycoder/school/BDA_final/data/processed/latest/collection_summary.json"
+  }
+}

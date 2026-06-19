@@ -1,0 +1,4 @@
+query,region,period,interest_value,is_partial,source,collected_at
+international wire fee,TW,2024-01,44,false,manual_google_trends_export,2026-06-18T00:00:00Z
+correspondent bank fee,TW,2024-01,18,false,manual_google_trends_export,2026-06-18T00:00:00Z
+USDC cross-border payment,TW,2024-01,9,false,manual_google_trends_export,2026-06-18T00:00:00Z

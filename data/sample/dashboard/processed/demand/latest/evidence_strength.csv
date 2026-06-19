@@ -1,0 +1,7 @@
+evidence_id,evidence_strength_level,evidence_strength_score,limitations,score_breakdown
+ev_sme_count,moderate,78,SME counts are not StableRoute customer counts.,"{""source_reliability"": ""35"", ""directness_to_target_customer"": ""8"", ""freshness"": ""20"", ""reproducibility"": ""15""}"
+ev_trade,strong,93,Trade value is not SME payment volume.,"{""source_reliability"": ""35"", ""directness_to_target_customer"": ""23"", ""freshness"": ""20"", ""reproducibility"": ""15""}"
+ev_fx_flow,moderate,78,Macro flows are not addressable revenue.,"{""source_reliability"": ""35"", ""directness_to_target_customer"": ""8"", ""freshness"": ""20"", ""reproducibility"": ""15""}"
+ev_fees,moderate,76,Public list prices can omit negotiated customer terms.,"{""source_reliability"": ""18"", ""directness_to_target_customer"": ""23"", ""freshness"": ""20"", ""reproducibility"": ""15""}"
+ev_routes,strong,83,Route outputs are scenario calculations.,"{""source_reliability"": ""18"", ""directness_to_target_customer"": ""30"", ""freshness"": ""20"", ""reproducibility"": ""15""}"
+ev_wtp,moderate,67,"WTP is estimated, not validated.","{""source_reliability"": ""18"", ""directness_to_target_customer"": ""14"", ""freshness"": ""20"", ""reproducibility"": ""15""}"

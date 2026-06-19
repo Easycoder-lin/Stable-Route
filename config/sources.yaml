@@ -1,0 +1,53 @@
+sources:
+  bank_of_taiwan:
+    enabled: true
+    category: fx
+    base_url: "https://rate.bot.com.tw"
+    path: "/xrt/flcsv/0/day"
+    timeout_seconds: 15
+    max_retries: 3
+
+  max_exchange:
+    enabled: true
+    category: onramp
+    base_url: "https://max-api.maicoin.com"
+    path: "/api/v2/depth"
+    market: "usdctwd"
+    timeout_seconds: 15
+    max_retries: 3
+
+  bitopro:
+    enabled: true
+    category: onramp
+    base_url: "https://api.bitopro.com"
+    path: "/v3/order-book/usdc_twd"
+    market: "usdc_twd"
+    timeout_seconds: 15
+    max_retries: 3
+
+  coingecko:
+    enabled: true
+    category: stablecoin
+    base_url: "https://api.coingecko.com/api/v3"
+    path: "/coins/markets"
+    coin_id: "usd-coin"
+    timeout_seconds: 15
+    max_retries: 3
+
+  etherscan:
+    enabled: true
+    category: network
+    base_url: "https://api.etherscan.io/v2/api"
+    ethereum_chain_id: 1
+    base_chain_id: 8453
+    estimated_usdc_transfer_gas_units: 65000
+    timeout_seconds: 15
+    max_retries: 3
+
+  base_rpc:
+    enabled: true
+    category: network
+    rpc_url_env: BASE_RPC_URL
+    estimated_usdc_transfer_gas_units: 65000
+    timeout_seconds: 15
+    max_retries: 3

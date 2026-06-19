@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="224" role="img">
+<title>WTP sensitivity to route-saving bps</title>
+<text x="20" y="30" font-size="18">WTP sensitivity to route-saving bps</text>
+<text x="20" y="75" font-size="12">5</text>
+<rect x="190" y="60" width="173" height="20" fill="#2f6f73" />
+<text x="373" y="75" font-size="12">632.8295454545454545454545454 TWD</text>
+<text x="20" y="111" font-size="12">10</text>
+<rect x="190" y="96" width="260" height="20" fill="#2f6f73" />
+<text x="460" y="111" font-size="12">947.8295454545454545454545454 TWD</text>
+<text x="20" y="147" font-size="12">15</text>
+<rect x="190" y="132" width="346" height="20" fill="#2f6f73" />
+<text x="546" y="147" font-size="12">1262.829545454545454545454545 TWD</text>
+<text x="20" y="183" font-size="12">25</text>
+<rect x="190" y="168" width="520" height="20" fill="#2f6f73" />
+<text x="720" y="183" font-size="12">1892.829545454545454545454545 TWD</text>
+</svg>

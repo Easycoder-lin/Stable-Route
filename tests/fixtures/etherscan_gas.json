@@ -1,0 +1,20 @@
+{
+  "1": {
+    "status": "1",
+    "message": "OK",
+    "result": {
+      "SafeGasPrice": "2",
+      "ProposeGasPrice": "3",
+      "FastGasPrice": "4"
+    }
+  },
+  "8453": {
+    "status": "1",
+    "message": "OK",
+    "result": {
+      "SafeGasPrice": "0.01",
+      "ProposeGasPrice": "0.02",
+      "FastGasPrice": "0.03"
+    }
+  }
+}

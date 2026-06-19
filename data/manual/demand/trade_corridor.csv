@@ -1,0 +1,5 @@
+period,origin_country,destination_country,trade_direction,value_usd,product_category,source
+2023,Taiwan,United States,exports,76000000000,All goods,Taiwan Customs sample
+2023,United States,Taiwan,imports,43000000000,All goods,Taiwan Customs sample
+2024,Taiwan,United States,exports,82000000000,All goods,Taiwan Customs sample
+2024,United States,Taiwan,imports,46000000000,All goods,Taiwan Customs sample

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="224" role="img">
+<title>Route base cost by amount</title>
+<text x="20" y="30" font-size="18">Route base cost by amount</text>
+<text x="20" y="75" font-size="12">bank_wire_1000</text>
+<rect x="190" y="60" width="293" height="20" fill="#2f6f73" />
+<text x="493" y="75" font-size="12">20.32010243277848911651728553 USD</text>
+<text x="20" y="111" font-size="12">bank_wire_5000</text>
+<rect x="190" y="96" width="311" height="20" fill="#2f6f73" />
+<text x="511" y="111" font-size="12">21.60051216389244558258642766 USD</text>
+<text x="20" y="147" font-size="12">bank_wire_10000</text>
+<rect x="190" y="132" width="335" height="20" fill="#2f6f73" />
+<text x="535" y="147" font-size="12">23.20102432778489116517285531 USD</text>
+<text x="20" y="183" font-size="12">bank_wire_50000</text>
+<rect x="190" y="168" width="520" height="20" fill="#2f6f73" />
+<text x="720" y="183" font-size="12">36.00512163892445582586427657 USD</text>
+</svg>

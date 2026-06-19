@@ -1,0 +1,6 @@
+provider,provider_type,country,service,fee_name,fee_type,fixed_fee,percentage_fee,minimum_fee,maximum_fee,currency,fx_markup,variable_fee,effective_date,source_url,source_status,notes
+Generic Taiwan Bank,bank,Taiwan,international_wire,correspondent_fee,variable,20,,,,USD,,true,2026-06-18,config/manual_fees.yaml,manual_proxy,Variable correspondent and beneficiary fee proxy.
+Generic Taiwan Bank,bank,Taiwan,foreign_exchange,posted_spread,spread,,,,,TWD,estimated,true,2026-06-18,https://rate.bot.com.tw/xrt?Lang=en-US,public_proxy,Observed posted FX spread can differ from customer quote.
+Wise Business,payment_platform,Global,business_payment,transfer_fee,percentage,,0.0065,,,USD,,false,2026-06-18,https://wise.com/,public_list_price,Analogous payment provider pricing; not a data-only product.
+Airwallex,payment_platform,Global,business_payment,fx_markup,percentage,,0.005,,,USD,,false,2026-06-18,https://www.airwallex.com/,public_list_price,Adjacent business payment platform benchmark.
+Generic Market Data Tool,financial_data_service,Global,market_data,subscription,fixed,49,,,,USD,,false,2026-06-18,manual_proxy,manual_proxy,Analogous subscription anchor, not direct competitor.

@@ -1,0 +1,13 @@
+[
+  {
+    "source": "coingecko",
+    "asset": "USDC",
+    "price_usd": "0.9997",
+    "deviation_from_peg": "0.0003",
+    "deviation_bps": "3.0000",
+    "market_cap_usd": "61000000000",
+    "volume_24h_usd": "8500000000",
+    "provider_updated_at": "2026-06-18T08:00:00Z",
+    "collected_at": "2026-06-19T14:37:10.062919Z"
+  }
+]
