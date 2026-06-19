@@ -4,7 +4,7 @@ project:
 
 student:
   name: ""
-  student_id: ""
+  student_id: "b10902055"
 
 course:
   name: "Big Data Systems"
@@ -12,7 +12,7 @@ course:
   university: "National Taiwan University"
 
 repository:
-  github_url: ""
+  github_url: "https://github.com/Easycoder-lin/BDA_final"
 
 deployment:
   live_url: ""

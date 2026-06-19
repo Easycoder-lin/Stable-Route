@@ -227,57 +227,6 @@ Tests do not depend on live APIs:
 pytest
 ```
 
-## Final Submission Report
-
-The final report build is driven by `config/submission.yaml`. Fill in the real `student.student_id` and `repository.github_url` before generating the submission PDF. The build intentionally refuses to create a final PDF when either value is missing, because the required filename is `<student_id>.pdf`.
-
-Recommended final validation sequence:
-
-```bash
-.venv/bin/python -m pytest
-.venv/bin/python scripts/run_pipeline.py --offline --calculate-routes
-.venv/bin/python scripts/build_demand_evidence.py --offline
-.venv/bin/python scripts/build_dashboard_demo_data.py
-.venv/bin/python scripts/build_final_report.py
-```
-
-Draft report assets can be generated before student metadata is available:
-
-```bash
-.venv/bin/python scripts/build_final_report.py --allow-missing-metadata
-```
-
-Report outputs:
-
-- `report/generated/final_report.md`
-- `report/generated/final_report.html`
-- `report/generated/build_summary.json`
-- `report/generated/*.csv` and `report/generated/*.json` report tables
-- `report/figures/*.svg` report figures
-- `dist/<student_id>.pdf`, `dist/submission_manifest.json`, and `dist/checksums.sha256` only after valid metadata is configured
-
-The report validator scans for unsupported wording such as guaranteed savings, unqualified willingness-to-pay claims, placeholder GitHub URLs, and missing demo/proxy labels:
-
-```bash
-.venv/bin/python scripts/validate_report_claims.py
-```
-
-## Data Limitations
-
-Public rates and fees are benchmarks, not guaranteed customer quotes.
-Correspondent-bank fees, negotiated FX rates, off-ramp eligibility,
-and legal treatment may vary by customer and transaction.
-
-Known limitations:
-
-- Public exchange order books can change quickly and may be rate-limited.
-- Bank FX terminology can be reversed if source layout changes; the parser documents and tests the convention.
-- Network gas oracle data plus a gas-unit assumption is only an estimate.
-- Manual fee configuration is a reviewed interim input for the current route-cost engine.
-- Current exchange trading and withdrawal fees are missing unless configured with verified values, so stablecoin routes are partial and non-rankable by default.
-
-For detailed methodology, see [docs/route-cost-methodology.md](docs/route-cost-methodology.md).
-
 ## Ethics and Terms
 
 StableRoute uses public endpoints and records source metadata for reproducibility. Users should review each provider's terms of service before production use, avoid excessive request volume, and never store API secrets in raw snapshots or committed files.
