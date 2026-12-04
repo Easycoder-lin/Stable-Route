@@ -13,15 +13,23 @@ ROOT = Path(__file__).resolve().parents[2]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from dashboard.components.filters import sidebar_filters
+from dashboard.components.filters import sidebar_filters, sidebar_operating_mode
 from dashboard.components.route_cards import render_recommendation_cards
-from dashboard.services.data_loader import load_dashboard_data, resolve_mode
+from dashboard.services.data_loader import DashboardDataError, load_dashboard_data
 from dashboard.services.route_view_model import filter_routes, recommendation_cards, route_csv_download, route_table
 from dashboard.utils.formatting import as_decimal
 
 st.set_page_config(page_title="Route Comparison", layout="wide")
 st.title("Route Comparison")
-data = load_dashboard_data(st.sidebar.selectbox("Operating mode", ["demo", "cached", "live"], index=["demo", "cached", "live"].index(resolve_mode())))
+mode = sidebar_operating_mode(st)
+try:
+    data = load_dashboard_data(mode)
+except DashboardDataError as exc:
+    st.info(str(exc))
+    st.stop()
+calculated = data["route_summary"].get("calculation_completed_at", "unknown")
+st.caption(f"Saved route calculation: {calculated}. Live market updates do not recalculate these routes.")
+st.warning("Order-book prices and available depth may change before execution. See Market and Risk for a USDC buy slippage estimate.")
 filters = sidebar_filters(st)
 routes = filter_routes(
     data["routes"],
