@@ -7,6 +7,7 @@ import json
 import tempfile
 from pathlib import Path
 from typing import Any
+from uuid import uuid4
 
 from stable_route.models.common import CollectionResult, json_ready
 
@@ -55,7 +56,7 @@ class RawStore:
             "used_cache": result.used_cache,
             "data_freshness": result.data_freshness,
         }
-        final_path = directory / f"{stamp}.json"
+        final_path = directory / f"{stamp}_{uuid4().hex}.json"
         with tempfile.NamedTemporaryFile("w", encoding="utf-8", dir=directory, delete=False) as handle:
             json.dump(json_ready(document), handle, ensure_ascii=False, indent=2)
             handle.write("\n")
@@ -64,7 +65,7 @@ class RawStore:
         return final_path
 
     def latest_for_source(self, source: str) -> Path | None:
-        """Return the newest raw snapshot for a source, if available."""
+        """Return a snapshot with the latest collection timestamp, if available."""
         source_dir = self.root / source
         if not source_dir.exists():
             return None
