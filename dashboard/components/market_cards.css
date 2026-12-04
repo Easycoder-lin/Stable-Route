@@ -1,0 +1,97 @@
+.sr-market-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 0.75rem;
+}
+
+.sr-market-quotes {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr));
+}
+
+.sr-market-card {
+  min-width: 0;
+  padding: 0.95rem 1rem;
+  border: 1px solid #d6e4e2;
+  border-radius: 0.7rem;
+  background: #f5faf9;
+  color: #182c30;
+}
+
+.sr-market-book {
+  border-top: 3px solid #2f6f73;
+  background: #fff;
+}
+
+.sr-market-book-partial { border-top-color: #a66324; }
+
+.sr-market-card header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.6rem;
+}
+
+.sr-market-card header h3,
+.sr-market-card header h4 {
+  margin: 0;
+  padding: 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.sr-market-card p { margin: 0; }
+
+.sr-market-source,
+.sr-market-label,
+.sr-market-card .sr-market-time {
+  color: #425b60;
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+.sr-market-card .sr-market-value {
+  margin: 0.18rem 0 0.42rem;
+  font-size: clamp(1.2rem, 3vw, 1.65rem);
+  font-weight: 720;
+  line-height: 1.25;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.sr-market-card .sr-market-time { margin-top: 0.4rem; }
+.sr-market-book .sr-market-label { margin-top: 0.55rem; }
+
+.sr-market-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem 0.7rem;
+  margin: 0;
+}
+
+.sr-market-stats dt { color: #425b60; font-size: 0.78rem; }
+.sr-market-stats dd {
+  margin: 0;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.sr-market-status {
+  padding: 0.13rem 0.45rem;
+  border-radius: 0.35rem;
+  background: #e2f2ea;
+  color: #244e3d;
+  font-size: 0.75rem;
+  font-weight: 650;
+}
+
+.sr-market-book-partial .sr-market-status {
+  background: #fff0dc;
+  color: #783e10;
+}
+
+@media (max-width: 420px) {
+  .sr-market-card { padding: 0.75rem; }
+  .sr-market-cards { gap: 0.55rem; }
+}

@@ -37,21 +37,23 @@ Cached mode reads `data/processed/latest/` and `data/processed/demand/latest/`.
 
 ## Live Mode
 
-Live mode also reads latest processed outputs, but expects those outputs to have been refreshed from live collectors before dashboard startup.
+Live mode polls public market sources every 30 seconds while the Home or Market and Risk page is open. It displays the Bank of Taiwan USD/TWD quote, CoinGecko USDC/USD, and MAX and BitoPro USDC/TWD order books. If the Bank of Taiwan feed is unavailable, the dashboard tries the Land Bank of Taiwan public spot quote and labels the bank that supplied the rate. The dashboard shows the fetch time and the source timestamp when available. Failed sources are marked unavailable. If both bank feeds fail and the exchange and USDC feeds are available, a separately labeled USDC-implied USD/TWD reference is shown.
 
 ```bash
-python scripts/run_pipeline.py --calculate-routes
-python scripts/build_demand_evidence.py
 STABLEROUTE_MODE=live streamlit run dashboard/app.py
 ```
 
+Market and Risk shows quote times in Taipei time and summarizes the estimated buy price range, average slippage, and unfilled quantity for each exchange. Enter a USDC quantity to update the estimates. Expand **Slippage and order book details** to see the final price level reached, the simulated fill, and the underlying order-book timestamps. Estimates use the displayed snapshot and exclude fees. Prices and liquidity can change before execution.
+
+The route comparison and demand report use saved results. To update route calculations with a fresh set of inputs, run `python scripts/run_pipeline.py --calculate-routes` separately.
+
 ## Required Processed Files
 
-At minimum, the dashboard expects route comparison JSON/CSV and route summary files. Demand files are optional but recommended for full page coverage.
+The route pages expect saved route comparison JSON and CSV. The live market view is available before any route calculation. Demand files are optional.
 
 ## Refresh Process
 
-The dashboard does not automatically run collectors. Refresh with:
+To regenerate offline route outputs, demand evidence, and demo files:
 
 ```bash
 python scripts/run_pipeline.py --offline --calculate-routes

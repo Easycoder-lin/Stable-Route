@@ -33,7 +33,7 @@ def test_streamlit_app_renders_title(monkeypatch):
     monkeypatch.setenv("STABLEROUTE_MODE", "demo")
     from streamlit.testing.v1 import AppTest
 
-    app = AppTest.from_file("dashboard/app.py")
+    app = AppTest.from_file(Path(__file__).resolve().parents[1] / "dashboard" / "app.py")
     app.run(timeout=10)
     assert not app.exception
     assert any("StableRoute" in item.value for item in app.title)

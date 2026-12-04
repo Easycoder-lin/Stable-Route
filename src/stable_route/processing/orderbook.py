@@ -19,6 +19,7 @@ class OrderBookFillResult(BaseModel):
     total_quote_cost: Decimal
     volume_weighted_average_price: Decimal | None
     best_ask: Decimal | None
+    last_filled_price: Decimal | None = None
     slippage_bps: Decimal | None
     is_fully_filled: bool
     unfilled_quantity: Decimal
@@ -44,6 +45,7 @@ def estimate_buy_cost(target_usdc: Decimal, ask_levels: list[OrderBookLevel]) ->
     total_cost = Decimal("0")
     filled = Decimal("0")
     best_ask = asks[0].price
+    last_filled_price = None
     for level in asks:
         if remaining <= 0:
             break
@@ -51,6 +53,7 @@ def estimate_buy_cost(target_usdc: Decimal, ask_levels: list[OrderBookLevel]) ->
         total_cost += take * level.price
         filled += take
         remaining -= take
+        last_filled_price = level.price
     vwap = total_cost / filled if filled > 0 else None
     slippage = ((vwap - best_ask) / best_ask * Decimal("10000")) if vwap is not None else None
     return OrderBookFillResult(
@@ -59,6 +62,7 @@ def estimate_buy_cost(target_usdc: Decimal, ask_levels: list[OrderBookLevel]) ->
         total_quote_cost=total_cost,
         volume_weighted_average_price=vwap,
         best_ask=best_ask,
+        last_filled_price=last_filled_price,
         slippage_bps=slippage,
         is_fully_filled=remaining == 0,
         unfilled_quantity=remaining,

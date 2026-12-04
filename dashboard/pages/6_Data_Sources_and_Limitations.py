@@ -11,12 +11,17 @@ ROOT = Path(__file__).resolve().parents[2]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+from dashboard.components.filters import sidebar_operating_mode
 from dashboard.components.source_table import source_table
-from dashboard.services.data_loader import load_dashboard_data, resolve_mode
+from dashboard.services.data_loader import DashboardDataError, load_dashboard_data
 
 st.set_page_config(page_title="Data Sources and Limitations", layout="wide")
 st.title("Data Sources and Limitations")
-data = load_dashboard_data(st.sidebar.selectbox("Operating mode", ["demo", "cached", "live"], index=["demo", "cached", "live"].index(resolve_mode())))
+try:
+    data = load_dashboard_data(sidebar_operating_mode(st))
+except DashboardDataError as exc:
+    st.info(str(exc))
+    st.stop()
 registry = data["source_registry"]
 if not registry.empty:
     category = st.multiselect("Category", sorted(registry["category"].dropna().unique()))
