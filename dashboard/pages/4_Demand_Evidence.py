@@ -13,15 +13,20 @@ ROOT = Path(__file__).resolve().parents[2]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+from dashboard.components.filters import sidebar_operating_mode
 from dashboard.components.metrics import render_metric_row
-from dashboard.services.data_loader import load_dashboard_data, resolve_mode
+from dashboard.services.data_loader import DashboardDataError, load_dashboard_data
 from dashboard.services.demand_view_model import adjusted_wtp, claim_rows, evidence_cards, wtp_rows
 from dashboard.utils.formatting import money_twd
 
 st.set_page_config(page_title="Demand Evidence", layout="wide")
 st.title("Demand Evidence")
 st.write("Taiwanese SME finance and operations staff with recurring overseas supplier payments who are evaluating alternative cross-border payment solutions.")
-data = load_dashboard_data(st.sidebar.selectbox("Operating mode", ["demo", "cached", "live"], index=["demo", "cached", "live"].index(resolve_mode())))
+try:
+    data = load_dashboard_data(sidebar_operating_mode(st))
+except DashboardDataError as exc:
+    st.info(str(exc))
+    st.stop()
 render_metric_row(st, [(card["label"], card["value"]) for card in evidence_cards(data["demand_summary"])])
 st.subheader("Claim Validation")
 claims = pd.DataFrame(claim_rows(data["claim_validation"]))

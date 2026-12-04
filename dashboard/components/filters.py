@@ -2,7 +2,18 @@
 
 from __future__ import annotations
 
-from dashboard.utils.constants import PAYMENT_AMOUNTS, RECEIVER_LABELS
+from dashboard.services.data_loader import resolve_mode
+from dashboard.utils.constants import MODES, PAYMENT_AMOUNTS, RECEIVER_LABELS
+
+
+def sidebar_operating_mode(st):
+    """Keep the selected mode when navigating between pages."""
+    st.session_state["_operating_mode"] = st.session_state.get("operating_mode", resolve_mode())
+
+    def save_mode():
+        st.session_state["operating_mode"] = st.session_state["_operating_mode"]
+
+    return st.sidebar.selectbox("Operating mode", tuple(reversed(MODES)), key="_operating_mode", on_change=save_mode)
 
 
 def sidebar_filters(st):

@@ -85,10 +85,10 @@
   },
   "offline": true,
   "output_files": {
-    "route_cost_comparison.csv": "/home/easycoder/school/BDA_final/data/processed/latest/route_cost_comparison.csv",
-    "route_cost_comparison.json": "/home/easycoder/school/BDA_final/data/processed/latest/route_cost_comparison.json",
-    "route_rankings.json": "/home/easycoder/school/BDA_final/data/processed/latest/route_rankings.json",
-    "route_calculation_summary.json": "/home/easycoder/school/BDA_final/data/processed/latest/route_calculation_summary.json"
+    "route_cost_comparison.csv": "data/sample/dashboard/processed/latest/route_cost_comparison.csv",
+    "route_cost_comparison.json": "data/sample/dashboard/processed/latest/route_cost_comparison.json",
+    "route_rankings.json": "data/sample/dashboard/processed/latest/route_rankings.json",
+    "route_calculation_summary.json": "data/sample/dashboard/processed/latest/route_calculation_summary.json"
   },
   "rounding_policy": "Internal Decimal precision retained; USD display 2 decimals, TWD display 2 decimals or nearest integer, bps 2 decimals, USDC at least 6 decimals."
 }

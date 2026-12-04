@@ -68,6 +68,21 @@ def _csv(path: Path, required_columns: set[str] | None = None, optional: bool = 
     return frame
 
 
+def load_market_snapshot(mode: str | None = None) -> dict[str, Any]:
+    """Read the stored market data independently of route outputs."""
+    route_dir = resolve_paths(mode).route_dir
+    return {
+        "fx_quotes": _json(route_dir / "fx_quotes.json", optional=True) or [],
+        "orderbooks": _json(route_dir / "cex_orderbooks.json", optional=True) or [],
+        "stablecoin_market": _json(route_dir / "stablecoin_market.json", optional=True) or [],
+    }
+
+
+def load_saved_network_fees(mode: str | None = None) -> list[dict]:
+    """Read stored gas estimates separately from frequently refreshed quotes."""
+    return _json(resolve_paths(mode).route_dir / "network_fees.json", optional=True) or []
+
+
 def load_dashboard_data(mode: str | None = None) -> dict[str, Any]:
     """Load all dashboard data from processed or demo outputs."""
     paths = resolve_paths(mode)
@@ -78,10 +93,8 @@ def load_dashboard_data(mode: str | None = None) -> dict[str, Any]:
         "routes_csv": _csv(paths.route_dir / "route_cost_comparison.csv", route_csv_columns),
         "rankings": _json(paths.route_dir / "route_rankings.json", optional=True) or {},
         "route_summary": _json(paths.route_dir / "route_calculation_summary.json", optional=True) or {},
-        "fx_quotes": _json(paths.route_dir / "fx_quotes.json", optional=True) or [],
-        "orderbooks": _json(paths.route_dir / "cex_orderbooks.json", optional=True) or [],
-        "stablecoin_market": _json(paths.route_dir / "stablecoin_market.json", optional=True) or [],
-        "network_fees": _json(paths.route_dir / "network_fees.json", optional=True) or [],
+        **load_market_snapshot(paths.mode),
+        "network_fees": load_saved_network_fees(paths.mode),
         "collection_summary": _json(paths.route_dir / "collection_summary.json", optional=True) or {},
         "demand_summary": _json(paths.demand_dir / "demand_evidence_summary.json", optional=True) or {},
         "evidence_items": _json(paths.demand_dir / "evidence_items.json", optional=True) or [],
